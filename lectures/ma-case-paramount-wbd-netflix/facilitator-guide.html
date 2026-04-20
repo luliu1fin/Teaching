@@ -1,0 +1,654 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Facilitator Guide — Paramount / WBD / Netflix Case</title>
+<style>
+
+:root {
+  --ink: #1a1a1a;
+  --muted: #555;
+  --rule: #e0e0e0;
+  --accent: #1f3a5f;
+  --bg-soft: #fafafa;
+}
+* { box-sizing: border-box; }
+html { font-size: 16px; }
+body {
+  font-family: "Georgia", "Cambria", "Times New Roman", serif;
+  color: var(--ink);
+  line-height: 1.55;
+  max-width: 7.5in;
+  margin: 0.6in auto 0.6in;
+  padding: 0 0.25in;
+  background: #fff;
+  -webkit-font-smoothing: antialiased;
+}
+.cover {
+  border-left: 6px solid var(--accent);
+  padding: 0.6rem 1.1rem 0.9rem;
+  margin: 0 0 1.5rem;
+  background: var(--bg-soft);
+}
+.cover .eyebrow {
+  font-family: "Helvetica Neue", "Arial", sans-serif;
+  font-size: 0.78rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent);
+  font-weight: 700;
+  margin-bottom: 0.2rem;
+}
+.cover .instructor {
+  font-family: "Helvetica Neue", "Arial", sans-serif;
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  color: var(--muted);
+  margin-bottom: 0.45rem;
+}
+.cover h1 {
+  font-family: "Helvetica Neue", "Arial", sans-serif;
+  color: var(--accent);
+  font-size: 1.8rem;
+  font-weight: 800;
+  line-height: 1.1;
+  margin: 0 0 0.3rem;
+  letter-spacing: -0.01em;
+}
+.cover .subtitle {
+  font-size: 0.95rem;
+  color: var(--muted);
+  font-style: italic;
+  margin: 0;
+}
+h1, h2, h3, h4 {
+  font-family: "Helvetica Neue", "Arial", sans-serif;
+  color: var(--ink);
+  line-height: 1.25;
+}
+h1 { font-size: 1.55rem; margin-top: 2rem; border-bottom: 2px solid var(--accent); padding-bottom: 0.3rem; }
+h2 { font-size: 1.25rem; margin-top: 1.8rem; color: var(--accent); }
+h3 { font-size: 1.05rem; margin-top: 1.3rem; }
+h4 { font-size: 0.95rem; margin-top: 1rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); }
+p, li { font-size: 0.98rem; }
+p { margin: 0.5rem 0 0.9rem; }
+ul, ol { margin: 0.4rem 0 0.9rem 1.3rem; padding: 0; }
+li { margin-bottom: 0.3rem; }
+strong { color: #000; }
+em { color: #333; }
+hr {
+  border: none;
+  height: 1px;
+  background: var(--rule);
+  margin: 1.5rem 0;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0.8rem 0 1.2rem;
+  font-size: 0.92rem;
+}
+th, td {
+  border: 1px solid var(--rule);
+  padding: 0.45rem 0.6rem;
+  vertical-align: top;
+  text-align: left;
+}
+th {
+  background: var(--bg-soft);
+  font-family: "Helvetica Neue", "Arial", sans-serif;
+  font-weight: 600;
+  font-size: 0.85rem;
+  letter-spacing: 0.02em;
+}
+blockquote {
+  border-left: 3px solid var(--accent);
+  margin: 1rem 0;
+  padding: 0.2rem 0 0.2rem 0.9rem;
+  color: var(--muted);
+  font-style: italic;
+}
+code {
+  font-family: "Consolas", "Menlo", monospace;
+  font-size: 0.88em;
+  background: var(--bg-soft);
+  padding: 0.08em 0.3em;
+  border-radius: 3px;
+}
+/* Footnotes */
+.footnote {
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+sup a {
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 600;
+}
+.footnote, .footnotes {
+  margin-top: 2rem;
+  padding-top: 0.8rem;
+  border-top: 2px solid var(--rule);
+  font-size: 5px;
+  line-height: 1.15;
+  color: var(--muted);
+  word-break: break-word;
+}
+.footnote hr, .footnotes hr { display: none; }
+.footnote ol, .footnotes ol { margin-left: 1.1rem; padding-left: 0.3rem; }
+.footnote li, .footnotes li { margin-bottom: 0.3rem; }
+.footnote p, .footnotes p { margin: 0.15rem 0; font-size: inherit; }
+.footnote-ref, .footnote-backref { text-decoration: none; font-size: 0.85em; }
+/* Checkbox-like bullet for voting options */
+li:has(> strong:first-child) { list-style-type: none; }
+/* Print */
+@page {
+  size: Letter;
+  margin: 0.55in 0.6in;
+}
+@media print {
+  body { margin: 0; max-width: none; padding: 0; }
+  .cover { page-break-inside: avoid; }
+  h1, h2, h3 { page-break-after: avoid; }
+  table, blockquote { page-break-inside: avoid; }
+  tr { page-break-inside: avoid; }
+  a { color: inherit; text-decoration: none; }
+}
+.badge {
+  display: inline-block;
+  background: var(--accent);
+  color: #fff;
+  font-family: "Helvetica Neue", sans-serif;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  padding: 0.1rem 0.5rem;
+  border-radius: 2px;
+  vertical-align: middle;
+}
+
+</style>
+</head>
+<body>
+<div class="cover">
+  <div class="eyebrow">FNCE2510 &middot; The Finance of Buyouts and Acquisitions</div>
+  <div class="instructor">Prof. Lu Liu &middot; Live Case Study</div>
+  <h1>Facilitator Guide</h1>
+  <p class="subtitle">M&A Live Case — The Battle for Warner Bros. Discovery</p>
+</div>
+<p><strong>Format:</strong> Model UN–style live case study
+<strong>Audience:</strong> ~70 undergraduates, Buyouts &amp; Acquisitions lecture
+<strong>Duration:</strong> 90 minutes
+<strong>Decision point:</strong> The case is frozen at <strong>Saturday, February 21, 2026</strong> — WBD has a signed merger agreement with Netflix (Dec 5, 2025) <em>and</em> an unsolicited superior $31/share all-cash offer from Paramount Skydance (Dec 8, 2025, revised Feb 2026). The WBD board has not yet declared a &ldquo;Superior Proposal&rdquo;; Netflix has not yet waived match rights. Students must deliberate as if the outcome is unknown.</p>
+<p>The reveal (what actually happened through April 15, 2026) comes at the end.</p>
+<hr>
+<h2 id="pre-class-prep-instructor">Pre-class prep (instructor)</h2>
+<ul>
+<li>[ ] Print camp briefs: 24 copies of Netflix (<code>student-netflix.html</code> → PDF), 24 copies of WBD (<code>student-wbd.html</code> → PDF), 24 copies of Paramount (<code>student-paramount.html</code> → PDF). Three colors of paper helps visibility.</li>
+<li>[ ] Project the slide deck (<code>slide-deck.html</code> — open in browser, press F for fullscreen). Slides 16–20 are the &ldquo;What Actually Happened&rdquo; reveal — advance to them only at the end.</li>
+<li>[ ] Have 3 large placards ready — NETFLIX / WARNER BROS. DISCOVERY / PARAMOUNT SKYDANCE — to mark seating zones.</li>
+<li>[ ] Name-tag stickers in three colors (optional but speeds formation).</li>
+<li>[ ] Voting slips for the WBD camp (half-sheets with three checkboxes: Netflix / Paramount Skydance / Reject both — stand alone).</li>
+<li>[ ] Whiteboards or flipcharts for each camp if the room allows.</li>
+</ul>
+<p><strong>Room setup:</strong> Divide the room into three zones before students arrive. Put the Netflix camp near the door (they leave first psychologically — &ldquo;builders not buyers&rdquo;). Put WBD in the middle (they are the decider). Put Paramount on the opposite side.</p>
+<hr>
+<h2 id="run-of-show">Run of show</h2>
+<h3 id="block-1-setup-and-framing-000005">Block 1 — Setup and framing (0:00–0:05)</h3>
+<p><strong>Slides 1–5.</strong></p>
+<ol>
+<li>
+<p>Open with a one-sentence stake: <em>&ldquo;By the end of today, the WBD camp will decide who — if anyone — wins the largest media merger since AT&amp;T–Time Warner. You&rsquo;ll make that decision with the same information the real board had on February 21, 2026.&rdquo;</em></p>
+</li>
+<li>
+<p>As students enter, hand each one a camp brief (aim for ~23–24 per camp). Assignment is random — they do not pick.</p>
+</li>
+<li>
+<p>Walk through Slide 3 (Timeline at a glance): Paramount-Skydance closed Aug 2025 → WBD announced split June 2025 → three-way auction Nov 2025 → Netflix wins Dec 5 → Paramount launches hostile tender Dec 8 → Paramount revises to $31 all-cash Feb 2026.</p>
+</li>
+<li>
+<p>Slide 4 (The decision): today you are frozen at Feb 21, 2026. Four days later the WBD board will declare one offer &ldquo;superior.&rdquo; You decide which one — or neither.</p>
+</li>
+<li>
+<p>Slide 5 (The rules of engagement):
+   - Each camp will read their brief in groups of 4–5.
+   - Every group prepares arguments on an assigned topic of the deal.
+   - One or two groups per camp will be called to present and take questions.
+   - WBD camp votes at the end. Netflix and Paramount camps lobby, cross-examine, and rebut — but do not vote.
+   - Public information only. The facts in your brief are fact-checked and footnoted; no making up numbers.</p>
+</li>
+</ol>
+<h3 id="block-2-camp-reading-and-group-formation-005015">Block 2 — Camp reading and group formation (0:05–0:15)</h3>
+<p><strong>Slide 6.</strong></p>
+<ul>
+<li>Students read their camp brief individually (8 minutes).</li>
+<li>Then form groups of 4–5 within their camp (~5 groups per camp). Groups pick a scribe.</li>
+<li><strong>Each group picks ONE of the five topics to focus on.</strong> Coordinate within each camp so every topic is covered by at least one group. If two groups want the same topic, have them split it (one focuses on the statement, one on the defense) — or the instructor can assign.</li>
+<li>For their chosen topic, each group prepares two things: (1) a <strong>2-minute statement</strong> (lead or rebut, per the running-order table in §7 of their brief); and (2) a <strong>defense</strong> against the cross-exam questions in §9 of their brief, which is organized by topic.</li>
+</ul>
+<p><strong>The five topics — framed from each camp&rsquo;s POV</strong> (the student briefs&rsquo; §7 has the full deliberation prompts per camp; this is an instructor reference):</p>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Netflix camp</th>
+<th>WBD camp</th>
+<th>Paramount camp</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A</td>
+<td>Strategic rationale — why break &ldquo;builders not buyers&rdquo;?</td>
+<td>Fiduciary duty and &ldquo;Superior Proposal&rdquo; analysis</td>
+<td>Strategic rationale — why is WBD worth $110B to us?</td>
+</tr>
+<tr>
+<td>B</td>
+<td>Financing &amp; consideration mix ($23.25 cash + $4.50 stock)</td>
+<td>Deal certainty: which offer is more likely to close?</td>
+<td>Financing stack: Ellison guarantee + sovereign funds + debt</td>
+</tr>
+<tr>
+<td>C</td>
+<td>Regulatory &amp; antitrust risk</td>
+<td>Shareholder value: cash vs. cash+stock math</td>
+<td>Regulatory path: foreign ownership, FCC, DOJ</td>
+</tr>
+<tr>
+<td>D</td>
+<td>Content/library fit (HBO, WB Studios, DC)</td>
+<td>Stakeholder impact: employees, creatives, communities</td>
+<td>Synergy and integration plan (Paramount+ / HBO Max merger)</td>
+</tr>
+<tr>
+<td>E</td>
+<td>Walk-away terms — when do we pay the $2.8B breakup fee?</td>
+<td>The &ldquo;stand-alone&rdquo; alternative — finish the split, take neither</td>
+<td>Antitrust and political risk — Hollywood open letter, Senate Dems</td>
+</tr>
+</tbody>
+</table>
+<h3 id="block-3-group-deliberation-015030">Block 3 — Group deliberation (0:15–0:30)</h3>
+<p><strong>Slide 7</strong> (timer visible).</p>
+<ul>
+<li>Groups spend 15 minutes on their <strong>chosen topic</strong> — not all five. Produce: (1) a 2-minute statement and (2) a defense against the §9 cross-exam questions for that topic.</li>
+<li>Instructor circulates; spend ~1–2 minutes per group. Ask sharpening questions, not leading ones. Examples:</li>
+<li>Netflix, topic A: &ldquo;If you break &lsquo;builders not buyers,&rsquo; what do you tell investors on the next earnings call?&rdquo;</li>
+<li>WBD, topic B: &ldquo;If Paramount&rsquo;s closing risk is higher, how much of a cash premium offsets it?&rdquo;</li>
+<li>
+<p>Paramount, topic C: &ldquo;Senate Democrats are demanding a foreign-investment review. How does that change your timeline?&rdquo;</p>
+</li>
+<li>
+<p>Each group should leave Block 3 with a <strong>tight 2-minute statement + one concession or red line</strong>, plus at least one rehearsed answer to each §9 cross-exam question for their topic (scribe writes them down).</p>
+</li>
+</ul>
+<h3 id="block-4-presentations-and-open-floor-030120">Block 4 — Presentations and open floor (0:30–1:20)</h3>
+<p><strong>Slide 8.</strong></p>
+<p>Cycle through topics A → E. All three camps speak on every topic, in a fixed 3-speaker order: <strong>Lead → Rebut → WBD response.</strong> Then the floor opens for unstructured cross-examination before moving to the next topic. The &ldquo;lead&rdquo; is the camp with the strongest card on that topic (shown bold below). WBD always closes as the decider. For each slot, call the group in the relevant camp that picked that topic. If two groups picked the same topic, pick one to present and let the other handle defense. If no group picked a topic in a camp, draw from the nearest group or skip the slot.</p>
+<table>
+<thead>
+<tr>
+<th>Topic</th>
+<th>1st · Lead (2 min)</th>
+<th>2nd · Rebut (2 min)</th>
+<th>3rd · WBD response (2 min)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A · Why this deal?</td>
+<td><strong>Netflix</strong></td>
+<td>Paramount</td>
+<td>WBD</td>
+</tr>
+<tr>
+<td>B · What&rsquo;s the right price?</td>
+<td><strong>Paramount</strong></td>
+<td>Netflix</td>
+<td>WBD</td>
+</tr>
+<tr>
+<td>C · Can it close in 18 months?</td>
+<td><strong>Netflix</strong></td>
+<td>Paramount</td>
+<td>WBD</td>
+</tr>
+<tr>
+<td>D · Can the combined company actually work?</td>
+<td><strong>Paramount</strong></td>
+<td>Netflix</td>
+<td>WBD</td>
+</tr>
+<tr>
+<td>E · When do you walk?</td>
+<td><strong>Netflix</strong></td>
+<td>Paramount</td>
+<td>WBD</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Per-topic timing</strong> (10 min each × 5 = 50 min):
+- 2 min — Lead presents
+- 2 min — Rebut presents
+- 2 min — WBD responds (how they weigh it)
+- <strong>4 min — Open floor.</strong> Moderated by instructor. Any student in any camp can ask a question, push back, or challenge. The three presenting groups can swap in teammates to answer. Let quieter voices in if possible. When the thread thins, call time and move to the next topic.</p>
+<p><strong>Why this ordering of leads:</strong>
+- A (Why this deal) — Netflix leads because they signed first (Dec 5); they defend the incumbent deal.
+- B (Price) — Paramount leads because their higher cash is their strongest card.
+- C (Can it close) — Netflix leads because their cleaner regulatory path is their strongest card.
+- D (Integration) — Paramount leads because they have the larger integration claim (merging the whole company).
+- E (When to walk) — Netflix leads because the $2.8B termination fee makes walking genuinely viable for them.</p>
+<p><strong>Facilitator tips:</strong>
+- <strong>Pace the open floor.</strong> 4 minutes goes fast if debate is hot; it drags if nobody engages. If the room is quiet after 1–2 min, pose one pointed question yourself to re-ignite it, then move on.
+- <strong>If one camp is dominating</strong>, surface the weakest argument on their side (&ldquo;What worries you most about your own position?&rdquo;). The strongest teaching moment is a student acknowledging an uncomfortable trade-off.
+- <strong>Name-check and rotate.</strong> In open floor, try to invite at least one student who hasn&rsquo;t spoken yet per topic.</p>
+<h3 id="block-5-wbd-vote-120126">Block 5 — WBD vote (1:20–1:26)</h3>
+<p><strong>Slide 9.</strong></p>
+<ol>
+<li><strong>Closing arguments first.</strong> Ask Netflix, then Paramount, for <strong>one-sentence</strong> closing arguments (whichever rep they designate). These lobby the WBD camp before they vote. Keep strict: one sentence each.</li>
+<li><strong>WBD camp huddles for 2 minutes.</strong> Each group states its position (one sentence) so the camp hears its own spectrum before voting.</li>
+<li><strong>Distribute voting slips.</strong> Each WBD student votes individually:
+   - <span style="display:inline-block;border:1.5px solid #555;width:0.95em;height:0.95em;vertical-align:-2px;margin-right:0.35em;"></span> Accept the Netflix merger agreement as signed
+   - <span style="display:inline-block;border:1.5px solid #555;width:0.95em;height:0.95em;vertical-align:-2px;margin-right:0.35em;"></span> Declare Paramount&rsquo;s $31/share all-cash offer a &ldquo;Superior Proposal&rdquo;
+   - <span style="display:inline-block;border:1.5px solid #555;width:0.95em;height:0.95em;vertical-align:-2px;margin-right:0.35em;"></span> Reject both — proceed with the stand-alone split plan</li>
+<li><strong>Count quickly</strong> at the front of the room on the whiteboard.</li>
+<li><strong>Announce the vote.</strong></li>
+</ol>
+<h3 id="block-6-reveal-and-debrief-126130">Block 6 — Reveal and debrief (1:26–1:30)</h3>
+<p><strong>Slides 16–20 (&ldquo;What Actually Happened&rdquo;), then slides 10–13 if time permits as debrief anchors (concepts recap, analyst voices, precedents, stakeholders).</strong></p>
+<ul>
+<li>Walk the class through the actual sequence:</li>
+<li><strong>Feb 17, 2026</strong> — Netflix granted WBD a waiver to talk to Paramount</li>
+<li><strong>Feb 24, 2026</strong> — Paramount raises to $31/share</li>
+<li><strong>Feb 26, 2026</strong> — WBD board declares Paramount&rsquo;s offer &ldquo;superior&rdquo;; Netflix formally waives match rights</li>
+<li><strong>Feb 27, 2026</strong> — Paramount pays Netflix $2.8B termination fee</li>
+<li><strong>Apr 14, 2026</strong> — 1,400+ Hollywood figures sign open letter opposing the merger</li>
+<li><strong>Apr 23, 2026</strong> — WBD shareholder meeting scheduled to vote (8 days from our class)</li>
+<li><strong>Q3 2026</strong> — expected closing; CBS Sports (Paramount&rsquo;s unit: NFL, SEC, UEFA) and TNT Sports (WBD&rsquo;s unit: MLB, NHL, NCAA) merge to form the #2 US sports media operation behind Disney/ESPN</li>
+<li>Compare the class vote against the board&rsquo;s Feb 26 decision.</li>
+<li>One closing question to the whole room: <em>&ldquo;Knowing what you know now, would you vote differently on April 23?&rdquo;</em> — hands up, no debate, just a temperature check.</li>
+</ul>
+<hr>
+<h2 id="cast-of-characters">Cast of characters</h2>
+<p>Useful to have open on a second screen while teaching. First-time mentions on slides get a quick one-line context; if a student asks &ldquo;who is X,&rdquo; read from here.</p>
+<p><strong>Warner Bros. Discovery (WBD)</strong>
+- <strong>David Zaslav</strong> — CEO. Ran Discovery, Inc. before the 2022 merger with WarnerMedia that created WBD.
+- <strong>Gunnar Wiedenfels</strong> — CFO; designated CEO of the planned &ldquo;Global Networks&rdquo; spin-off.
+- <strong>Samuel A. Di Piazza, Jr.</strong> — Chair of the WBD board.</p>
+<p><strong>Paramount Skydance Corp. (PSKY)</strong>
+- <strong>David Ellison</strong> — Chairman &amp; CEO. Founder of Skydance Media (2010). Son of Larry Ellison. Took over Paramount on August 7, 2025.
+- <strong>Larry Ellison</strong> — Co-founder of Oracle; Paramount Skydance&rsquo;s ultimate controlling economic backer. Personally guaranteed $40.4B of the WBD bid financing.
+- <strong>Jeff Shell</strong> — President of Paramount Skydance; former CEO of NBCUniversal (ousted 2023).
+- <strong>Shari Redstone</strong> — Former controlling shareholder of Paramount Global via National Amusements; drove the 2024 sale to Skydance.</p>
+<p><strong>Netflix</strong>
+- <strong>Ted Sarandos</strong> — Co-CEO (content side).
+- <strong>Greg Peters</strong> — Co-CEO (product/operations).
+- <strong>Spencer Neumann</strong> — CFO. Source of the &ldquo;$2.8 billion in our pocket&rdquo; quote.
+- <strong>Reed Hastings</strong> — Co-founder, Executive Chairman.</p>
+<p><strong>Regulators</strong>
+- <strong>Brendan Carr</strong> — Chairman, FCC (Federal Communications Commission). Called the Paramount deal &ldquo;cleaner&rdquo; than Netflix&rsquo;s.
+- <strong>Omeed Assefi</strong> — Acting Assistant Attorney General for Antitrust, US DOJ. Said Paramount&rsquo;s deal will &ldquo;absolutely not&rdquo; be on a fast-track.</p>
+<p><strong>Analysts (quoted on slide 11)</strong>
+- <strong>Richard Greenfield</strong> — LightShed Partners.
+- <strong>Steven Cahall</strong> — Wells Fargo.
+- <strong>Robert Fishman</strong> — MoffettNathanson.</p>
+<hr>
+<h2 id="glossary">Glossary</h2>
+<p>Plain-English definitions of the terms on the slides and in the camp briefs. If a student can&rsquo;t parse the materials, the answer is probably here.</p>
+<h3 id="deal-mechanics">Deal mechanics</h3>
+<ul>
+<li><strong>Superior Proposal clause</strong> — Standard in merger agreements. When a target signs a deal, it generally agrees not to solicit other bids (&ldquo;no-shop&rdquo;). The Superior Proposal clause is the escape hatch: if an unsolicited third-party bid arrives that the board determines — in good faith — is more favorable to shareholders and reasonably likely to close, the board can terminate the original deal, pay a breakup fee, and accept the new offer. WBD used this on Feb 26, 2026 to move from Netflix to Paramount.</li>
+<li><strong>Match rights</strong> — Usually paired with the Superior Proposal clause. Before the target terminates, the original acquirer gets a short window (typically 3–5 business days) to match or beat the rival bid. Netflix had match rights; it declined to use them and formally waived on Feb 26, 2026.</li>
+<li><strong>Breakup fee / Termination fee</strong> — A penalty the target pays the original acquirer if the target accepts a superior bid. WBD&rsquo;s Dec 5 deal with Netflix set this at $2.8B; Paramount paid it on Feb 27, 2026.</li>
+<li><strong>Ticking fee</strong> — A payment the acquirer makes to the target&rsquo;s shareholders for each period the deal remains unclosed past an agreed date. Rewards shareholders for waiting. Paramount&rsquo;s deal includes ~$0.25/share/quarter (~$620M/quarter) if the close slips past end of 2026.</li>
+<li><strong>Hostile tender offer</strong> — When the acquirer bypasses the target&rsquo;s board and offers to buy shares directly from shareholders on specified terms. Paramount&rsquo;s Dec 8, 2025 $30/share offer was hostile — WBD&rsquo;s board had not agreed.</li>
+<li><strong>No-shop / No-talk clause</strong> — Contractual restriction preventing the target from soliciting, or sometimes even discussing, other offers. A &ldquo;waiver&rdquo; (what Netflix granted on Feb 17) temporarily lifts this.</li>
+</ul>
+<h3 id="valuation-pricing">Valuation / pricing</h3>
+<ul>
+<li><strong>Unaffected share price</strong> — The target&rsquo;s stock price <em>before</em> rumors or news of the potential deal begin affecting it. WBD&rsquo;s $12.54 is pre-September 2025.</li>
+<li><strong>Premium</strong> — How much more the offer per share is relative to the unaffected price. Paramount&rsquo;s $31 vs. $12.54 = 147% premium.</li>
+<li><strong>Enterprise value (EV)</strong> — Total company value: equity value + debt − cash. EV is what the acquirer is really paying to own the business, because the acquirer assumes the debt.</li>
+</ul>
+<h3 id="legal-doctrine">Legal doctrine</h3>
+<ul>
+<li><strong>Revlon duty</strong> — From <em>Revlon, Inc. v. MacAndrews &amp; Forbes Holdings</em> (Delaware Supreme Court, 1986). Once a corporation is being sold (&ldquo;in play&rdquo;), the board&rsquo;s duty shifts from long-term stewardship to maximizing immediate shareholder value. This is why the WBD board can&rsquo;t simply reject a superior offer out of stakeholder concerns — their legal duty is to the shareholders&rsquo; pocket.</li>
+<li><strong>&ldquo;In play&rdquo;</strong> — M&amp;A term meaning the company has become a sale target. Once recognized as in play, <em>Revlon</em> duties attach.</li>
+</ul>
+<h3 id="regulation">Regulation</h3>
+<ul>
+<li><strong>FCC (Federal Communications Commission)</strong> — Regulates broadcast TV and media ownership in the US. Must approve mergers involving broadcast licenses.</li>
+<li><strong>FCC §310 (Section 310 of the Communications Act)</strong> — Foreign-ownership limits on US broadcast licensees. Paramount&rsquo;s ~$24B of Gulf sovereign-fund debt and Tencent investment required Section 310 analysis; FCC Chair Carr publicly confirmed it qualifies as &ldquo;bona fide debt&rdquo; (meaning it doesn&rsquo;t count as foreign ownership for §310 purposes).</li>
+<li><strong>DOJ Antitrust Division</strong> — Reviews mergers for competition concerns. Led by the Acting AAG for Antitrust, Omeed Assefi.</li>
+<li><strong>UK CMA (Competition and Markets Authority)</strong> — UK regulator; can investigate international deals with UK effects.</li>
+<li><strong>Sovereign wealth fund</strong> — State-owned investment fund. Saudi PIF (Public Investment Fund), Qatar Investment Authority, Abu Dhabi Investment Authority are all backing Paramount&rsquo;s WBD financing.</li>
+</ul>
+<h3 id="industry">Industry</h3>
+<ul>
+<li><strong>Linear TV</strong> — Traditional scheduled television: cable, satellite, broadcast. You watch what&rsquo;s airing at the time it airs. Revenue = ads + &ldquo;affiliate fees&rdquo; from cable distributors. Structurally declining as consumers cut the cord.</li>
+<li><strong>Linear company</strong> — A media company whose revenue/profit base is dominated by linear TV rather than streaming. WBD&rsquo;s &ldquo;Global Networks&rdquo; side (CNN, TNT U.S., Discovery) is linear. Wells Fargo called the combined Paramount + WBD &ldquo;a beast of a mostly linear company.&rdquo;</li>
+<li><strong>Streaming (SVOD)</strong> — Subscription Video On Demand: Netflix, HBO Max, Paramount+. On-demand, subscription-based.</li>
+<li><strong>Affiliate fees</strong> — What cable/satellite distributors (Comcast, Charter) pay to carry a network (CNN, ESPN, TNT). The economic engine of linear TV; shrinks with cord-cutting.</li>
+<li><strong>Content library</strong> — The back catalog of owned intellectual property (films, TV shows). WBD&rsquo;s library includes Harry Potter, Lord of the Rings, DC, Friends, Game of Thrones. A key competitive asset for streaming retention.</li>
+<li><strong>RSN (Regional Sports Network)</strong> — Local sports cable channels (YES, NESN). Disney–Fox (2019) required RSN divestitures as an antitrust remedy.</li>
+<li><strong>HBO Max / Max</strong> — WBD&rsquo;s premium streaming service.</li>
+<li><strong>Paramount+</strong> — Paramount Skydance&rsquo;s streaming service.</li>
+<li><strong>DC Studios</strong> — WBD&rsquo;s comic-book IP unit (Superman, Batman).</li>
+</ul>
+<h3 id="governance-proxy">Governance / proxy</h3>
+<ul>
+<li><strong>Proxy adviser</strong> — Firms (Glass Lewis, ISS) that advise institutional investors how to vote on shareholder ballots. A &ldquo;FOR&rdquo; recommendation from Glass Lewis is a meaningful tailwind for a deal.</li>
+<li><strong>National Amusements Inc. (NAI)</strong> — Redstone family holding company that controlled ~77% of Paramount Global&rsquo;s voting stock before the Skydance deal.</li>
+<li><strong>Reverse Morris Trust</strong> — Tax-free corporate structure where a parent spins off a subsidiary that then merges with a third party. Used to form WBD in 2022 from AT&amp;T&rsquo;s WarnerMedia + Discovery.</li>
+</ul>
+<h3 id="structures-referenced-in-this-case">Structures referenced in this case</h3>
+<ul>
+<li><strong>Tender offer</strong> — Offer made directly to shareholders to buy their shares. Can be &ldquo;friendly&rdquo; (with board approval) or &ldquo;hostile&rdquo; (without). Paramount&rsquo;s Dec 8 tender was hostile.</li>
+<li><strong>Merger agreement</strong> — Negotiated contract between target and acquirer covering price, structure, conditions, protections. Netflix&rsquo;s Dec 5 deal with WBD was a merger agreement; Paramount&rsquo;s Dec 8 tender was not.</li>
+<li><strong>Irrevocable personal guarantee</strong> — A legally binding commitment by an individual (here, Larry Ellison) to stand behind a corporate obligation with their personal wealth. Gave Paramount&rsquo;s $31 bid credibility the Dec $30 bid lacked.</li>
+</ul>
+<hr>
+<h2 id="hypothetical-debate-instructor-fallback">Hypothetical debate — instructor fallback</h2>
+<p>If a topic stalls or no group volunteers, seed the debate with the model statements below. These are drawn directly from the camp briefs; use sparingly and let students drive first.</p>
+<h3 id="topic-a-why-this-deal-why-now">Topic A · &ldquo;Why this deal, why now?&rdquo;</h3>
+<ul>
+<li><strong>Netflix (lead):</strong> <em>&ldquo;HBO, Warner Bros. Studios, and DC are the most valuable still-public content library left. Letting them go to Paramount — a sub-scale, over-levered combined company — would be a generational strategic failure. Yes, we said &lsquo;builders, not buyers&rsquo; for 15 years. This is the asset that breaks the rule.&rdquo;</em></li>
+<li><strong>Paramount (rebut):</strong> <em>&ldquo;Netflix&rsquo;s 6-week pivot from &lsquo;no interest in legacy media&rsquo; to an $82.7B signed agreement is panic, not strategy. A combined Paramount + WBD is the only credible #2 behind Disney — scale, sports, streaming bundle, theatrical slate. We&rsquo;ve been building toward this since Skydance closed in August.&rdquo;</em></li>
+<li><strong>WBD (respond):</strong> <em>&ldquo;Both arguments assume we must sell. The Superior Proposal test asks us to compare offers, not validate either buyer&rsquo;s story. Our fiduciary question is narrower: which path — Netflix, Paramount, or stand-alone — maximizes shareholder value under Revlon.&rdquo;</em></li>
+</ul>
+<h3 id="topic-b-whats-the-right-price">Topic B · &ldquo;What&rsquo;s the right price?&rdquo;</h3>
+<ul>
+<li><strong>Paramount (lead):</strong> <em>&ldquo;$31 all-cash is a 147% premium to WBD&rsquo;s unaffected $12.54 price, vs. Netflix&rsquo;s $27.75 blended (121%). Our offer is backed by Larry Ellison&rsquo;s $40.4 billion irrevocable personal guarantee. Netflix&rsquo;s $4.50 stock component floats with NFLX — our cash is fixed.&rdquo;</em></li>
+<li><strong>Netflix (rebut):</strong> <em>&ldquo;A higher headline price with lower deal certainty is not a better offer. Our closing path is cleaner: no Gulf sovereign-fund financing, no Senate foreign-investment review, no 1,400-signature Hollywood opposition letter. Risk-adjust $31 for closing probability and your gap vanishes.&rdquo;</em></li>
+<li><strong>WBD (respond):</strong> <em>&ldquo;The right price equals (offer) × (probability of closing) − (friction costs). We need to assign real numbers to each side&rsquo;s probability of close. Our answer will turn on those numbers, not on headlines.&rdquo;</em></li>
+</ul>
+<h3 id="topic-c-can-this-deal-actually-close-in-18-months">Topic C · &ldquo;Can this deal actually close in 18 months?&rdquo;</h3>
+<ul>
+<li><strong>Netflix (lead):</strong> <em>&ldquo;We are financing with our own balance sheet — $9 billion in cash, $9.5 billion in annual free cash flow, no sovereign debt. The Disney–Fox precedent cleared with narrow divestitures. Our closing path is clean.&rdquo;</em></li>
+<li><strong>Paramount (rebut):</strong> <em>&ldquo;FCC Chair Carr publicly called our deal &lsquo;cleaner&rsquo; than Netflix&rsquo;s on March 3. Our Gulf sovereign-fund financing is genuine debt, not foreign ownership — it doesn&rsquo;t trigger the Section 310 cap. Netflix needs WBD to separate Global Networks first — that&rsquo;s a contingency we don&rsquo;t have.&rdquo;</em></li>
+<li><strong>WBD (respond):</strong> <em>&ldquo;We weigh two regulators: the FCC (on foreign ownership) and the DOJ (on antitrust). Carr&rsquo;s public remark pulls toward Paramount; Assefi&rsquo;s &lsquo;absolutely not fast-track&rsquo; pulls the other way. We cannot let political volatility derail the deal post-signing.&rdquo;</em></li>
+</ul>
+<h3 id="topic-d-can-the-combined-company-actually-work">Topic D · &ldquo;Can the combined company actually work?&rdquo;</h3>
+<ul>
+<li><strong>Paramount (lead):</strong> <em>&ldquo;Paramount+ (79M subs) plus HBO Max (131.6M) yields 210+ million from day one, with the #2 US studio complex behind Disney, a merged CBS + TNT sports portfolio, and $3 billion in targeted savings. This is the only path to streaming scale and theatrical breadth.&rdquo;</em></li>
+<li><strong>Netflix (rebut):</strong> <em>&ldquo;Paramount closed the Skydance merger six months ago and has not yet demonstrated integration execution. Integrating HBO — a writer-driven premium brand — into a cost-cut-oriented Paramount culture risks destroying what makes HBO valuable. We preserve HBO; Paramount absorbs it.&rdquo;</em></li>
+<li><strong>WBD (respond):</strong> <em>&ldquo;We care about day-2 execution and cultural preservation. Which acquirer keeps more of WBD&rsquo;s creative leadership, writers, and production infrastructure intact? The 1,400-signature opposition letter is one signal. Our post-close protections are leverage we have now — before declaring either offer superior.&rdquo;</em></li>
+</ul>
+<h3 id="topic-e-when-do-you-walk">Topic E · &ldquo;When do you walk?&rdquo;</h3>
+<ul>
+<li><strong>Netflix (lead):</strong> <em>&ldquo;If Paramount raises past $32, we walk and pocket the $2.8 billion breakup fee. Our content budget stays at $20 billion for 2026. Our stock re-rates on a disciplined-buyer signal. Walking is a Netflix win, not a defeat.&rdquo;</em></li>
+<li><strong>Paramount (rebut):</strong> <em>&ldquo;Netflix walking confirms they could not execute at scale — the credibility cost for future M&amp;A is real. And WBD is a once-in-a-generation asset: they will not get a second shot at HBO, DC, and WB combined. Walking is capitulation dressed as discipline.&rdquo;</em></li>
+<li><strong>WBD (respond):</strong> <em>&ldquo;Our Option 3 — reject both and execute the stand-alone split — leaves a 147% cash premium on the table today. Revlon makes that hard to defend to shareholders once the company is &lsquo;in play.&rsquo; But a hostile Paramount tender we reject cleanly may still keep Option 3 alive.&rdquo;</em></li>
+</ul>
+<hr>
+<h2 id="debrief-cues-if-time-allows">Debrief cues (if time allows)</h2>
+<p>Pick one to end on:</p>
+<ul>
+<li><strong>Fiduciary duty vs. stakeholder duty</strong> — Delaware law obligates the WBD board to maximize shareholder value. The open letter from 1,400 industry figures asks them to weigh jobs and creative output. How should a board reconcile these?</li>
+<li><strong>Cash vs. stock in volatile markets</strong> — Netflix&rsquo;s $27.75 blended offer moves with Netflix&rsquo;s stock price; Paramount&rsquo;s $31 is fixed in cash. How would you quantify the risk-adjusted value?</li>
+<li><strong>Deal certainty premium</strong> — Paramount&rsquo;s offer carries foreign-ownership, antitrust, and political-pressure risks that Netflix&rsquo;s did not. How many dollars per share is certainty worth?</li>
+<li><strong>The builder-buyer question</strong> — Netflix spent 15 years saying it would never buy a legacy media company, then bid $82.7B for one. What changed? And what does it signal about the streaming industry&rsquo;s maturity?</li>
+</ul>
+<hr>
+<h2 id="instructor-notes">Instructor notes</h2>
+<ul>
+<li><strong>Timing discipline.</strong> The whole thing falls apart if Block 3 runs long. Use a visible timer.</li>
+<li><strong>Balancing the camps.</strong> The briefs are written to give each camp a plausible argument. If one camp is losing badly in the room, the brief is not the problem — reframe with a Socratic prompt.</li>
+<li><strong>If a group refuses to volunteer.</strong> Cold-call. You can use the assigned-topic structure to say, &ldquo;Topic C, Netflix camp — who&rsquo;s presenting?&rdquo;</li>
+<li><strong>If debate gets heated.</strong> Good. Stop only if it becomes personal rather than substantive. Model disagreement without disrespect.</li>
+<li><strong>Attendance take.</strong> Have students write their name and camp on their voting slip (WBD) or on an exit card (Netflix/Paramount) with a one-sentence takeaway.</li>
+</ul>
+<hr>
+<h2 id="assumptions-and-design-rationale">Assumptions and design rationale</h2>
+<p><strong>Key assumptions</strong>
+- Students have done light pre-reading on M&amp;A basics (auction processes, fiduciary duty, breakup fees) from prior lectures.
+- The room supports three seating zones and a projector with slide advance.
+- 90 minutes is hard-capped; no buffer for late starts.</p>
+<p><strong>Design rationale</strong>
+- <strong>Model UN vs. classical HBS case.</strong> Classical case method asks the whole class to consider one protagonist&rsquo;s decision. Model UN assigns perspectives. We chose Model UN because the dominant pedagogical risk with 70 undergrads is disengagement; forcing perspective assignment guarantees every student has a stake.
+- <strong>Frozen at Feb 21, 2026 (not April).</strong> Freezing just before the board&rsquo;s Feb 26 decision keeps the answer unknown to students while giving them all the material facts. If we froze at April, the question (&ldquo;will shareholders approve?&rdquo;) is less rich than the board&rsquo;s choice between two signed-or-signable offers.
+- <strong>One topic per group.</strong> Reduces free-riding (each group owns a distinct output) and prevents repetitive presentations. Cross-camp sequencing on the same topic creates the dialectic.</p>
+<p><strong>What was verified vs. uncertain</strong>
+- Verified against public reporting (Reuters, Bloomberg, WSJ, Variety, The Hollywood Reporter, CNBC, company press releases, SEC filings). All key dates, prices, and subscriber counts are footnoted in the camp briefs with pointers to <code>05-sources.md</code>.
+- Uncertain / flagged in briefs: (1) the post-close structural outcome of WBD&rsquo;s June 2025 split plan after a full-company acquisition; (2) Tencent&rsquo;s final role in financing given shifting reports between Dec 2025 and April 2026; (3) any non-public advisor roles (e.g., CAA/Bryan Lourd) that surface in trade press but not in primary reporting. These are marked as &ldquo;[unverified as of April 2026]&rdquo; where relevant.</p>
+<hr>
+<h2 id="wall-clock-timelines">Wall-clock timelines</h2>
+<p>Same 90-minute run of show, two different start times.</p>
+<h3 id="class-starting-at-830-am-ends-1000-am">Class starting at 8:30 a.m. (ends 10:00 a.m.)</h3>
+<table>
+<thead>
+<tr>
+<th>Time</th>
+<th>Block</th>
+<th>What</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>8:30 – 8:35</td>
+<td>Block 1 · Setup</td>
+<td>Frame the case, camp assignments (slides 1–5)</td>
+</tr>
+<tr>
+<td>8:35 – 8:45</td>
+<td>Block 2 · Read + groups</td>
+<td>Silent read; form groups of 4–5; each group picks one topic (slide 6)</td>
+</tr>
+<tr>
+<td>8:45 – 9:00</td>
+<td>Block 3 · Deliberation</td>
+<td>Groups prep a 2-min statement + defense (slide 7)</td>
+</tr>
+<tr>
+<td><strong>9:00 – 9:50</strong></td>
+<td><strong>Block 4 · Presentations</strong></td>
+<td>5 topics × 10 min each (slide 8)</td>
+</tr>
+<tr>
+<td>&nbsp;&nbsp;&nbsp;9:00 – 9:10</td>
+<td>Topic A</td>
+<td>Why this deal, why now?</td>
+</tr>
+<tr>
+<td>&nbsp;&nbsp;&nbsp;9:10 – 9:20</td>
+<td>Topic B</td>
+<td>What&rsquo;s the right price?</td>
+</tr>
+<tr>
+<td>&nbsp;&nbsp;&nbsp;9:20 – 9:30</td>
+<td>Topic C</td>
+<td>Can this deal actually close?</td>
+</tr>
+<tr>
+<td>&nbsp;&nbsp;&nbsp;9:30 – 9:40</td>
+<td>Topic D</td>
+<td>Can the combined company actually work?</td>
+</tr>
+<tr>
+<td>&nbsp;&nbsp;&nbsp;9:40 – 9:50</td>
+<td>Topic E</td>
+<td>When do you walk?</td>
+</tr>
+<tr>
+<td>9:50 – 9:56</td>
+<td>Block 5 · Vote</td>
+<td>Closing arguments → WBD ballots (slide 9)</td>
+</tr>
+<tr>
+<td>9:56 – 10:00</td>
+<td>Block 6 · Reveal</td>
+<td>&ldquo;What actually happened&rdquo; + debrief (slides 14–18)</td>
+</tr>
+</tbody>
+</table>
+<h3 id="class-starting-at-1015-am-ends-1145-am">Class starting at 10:15 a.m. (ends 11:45 a.m.)</h3>
+<table>
+<thead>
+<tr>
+<th>Time</th>
+<th>Block</th>
+<th>What</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>10:15 – 10:20</td>
+<td>Block 1 · Setup</td>
+<td>Frame the case, camp assignments (slides 1–5)</td>
+</tr>
+<tr>
+<td>10:20 – 10:30</td>
+<td>Block 2 · Read + groups</td>
+<td>Silent read; form groups of 4–5; each group picks one topic (slide 6)</td>
+</tr>
+<tr>
+<td>10:30 – 10:45</td>
+<td>Block 3 · Deliberation</td>
+<td>Groups prep a 2-min statement + defense (slide 7)</td>
+</tr>
+<tr>
+<td><strong>10:45 – 11:35</strong></td>
+<td><strong>Block 4 · Presentations</strong></td>
+<td>5 topics × 10 min each (slide 8)</td>
+</tr>
+<tr>
+<td>&nbsp;&nbsp;&nbsp;10:45 – 10:55</td>
+<td>Topic A</td>
+<td>Why this deal, why now?</td>
+</tr>
+<tr>
+<td>&nbsp;&nbsp;&nbsp;10:55 – 11:05</td>
+<td>Topic B</td>
+<td>What&rsquo;s the right price?</td>
+</tr>
+<tr>
+<td>&nbsp;&nbsp;&nbsp;11:05 – 11:15</td>
+<td>Topic C</td>
+<td>Can this deal actually close?</td>
+</tr>
+<tr>
+<td>&nbsp;&nbsp;&nbsp;11:15 – 11:25</td>
+<td>Topic D</td>
+<td>Can the combined company actually work?</td>
+</tr>
+<tr>
+<td>&nbsp;&nbsp;&nbsp;11:25 – 11:35</td>
+<td>Topic E</td>
+<td>When do you walk?</td>
+</tr>
+<tr>
+<td>11:35 – 11:41</td>
+<td>Block 5 · Vote</td>
+<td>Closing arguments → WBD ballots (slide 9)</td>
+</tr>
+<tr>
+<td>11:41 – 11:45</td>
+<td>Block 6 · Reveal</td>
+<td>&ldquo;What actually happened&rdquo; + debrief (slides 14–18)</td>
+</tr>
+</tbody>
+</table>
+</body>
+</html>

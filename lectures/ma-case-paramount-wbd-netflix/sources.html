@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Master Source List — Paramount / WBD / Netflix Case</title>
+<style>
+
+:root {
+  --ink: #1a1a1a;
+  --muted: #555;
+  --rule: #e0e0e0;
+  --accent: #444444;
+  --bg-soft: #fafafa;
+}
+* { box-sizing: border-box; }
+html { font-size: 16px; }
+body {
+  font-family: "Georgia", "Cambria", "Times New Roman", serif;
+  color: var(--ink);
+  line-height: 1.55;
+  max-width: 7.5in;
+  margin: 0.6in auto 0.6in;
+  padding: 0 0.25in;
+  background: #fff;
+  -webkit-font-smoothing: antialiased;
+}
+.cover {
+  border-left: 6px solid var(--accent);
+  padding: 0.6rem 1.1rem 0.9rem;
+  margin: 0 0 1.5rem;
+  background: var(--bg-soft);
+}
+.cover .eyebrow {
+  font-family: "Helvetica Neue", "Arial", sans-serif;
+  font-size: 0.78rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent);
+  font-weight: 700;
+  margin-bottom: 0.2rem;
+}
+.cover .instructor {
+  font-family: "Helvetica Neue", "Arial", sans-serif;
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  color: var(--muted);
+  margin-bottom: 0.45rem;
+}
+.cover h1 {
+  font-family: "Helvetica Neue", "Arial", sans-serif;
+  color: var(--accent);
+  font-size: 1.8rem;
+  font-weight: 800;
+  line-height: 1.1;
+  margin: 0 0 0.3rem;
+  letter-spacing: -0.01em;
+}
+.cover .subtitle {
+  font-size: 0.95rem;
+  color: var(--muted);
+  font-style: italic;
+  margin: 0;
+}
+h1, h2, h3, h4 {
+  font-family: "Helvetica Neue", "Arial", sans-serif;
+  color: var(--ink);
+  line-height: 1.25;
+}
+h1 { font-size: 1.55rem; margin-top: 2rem; border-bottom: 2px solid var(--accent); padding-bottom: 0.3rem; }
+h2 { font-size: 1.25rem; margin-top: 1.8rem; color: var(--accent); }
+h3 { font-size: 1.05rem; margin-top: 1.3rem; }
+h4 { font-size: 0.95rem; margin-top: 1rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); }
+p, li { font-size: 0.98rem; }
+p { margin: 0.5rem 0 0.9rem; }
+ul, ol { margin: 0.4rem 0 0.9rem 1.3rem; padding: 0; }
+li { margin-bottom: 0.3rem; }
+strong { color: #000; }
+em { color: #333; }
+hr {
+  border: none;
+  height: 1px;
+  background: var(--rule);
+  margin: 1.5rem 0;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0.8rem 0 1.2rem;
+  font-size: 0.92rem;
+}
+th, td {
+  border: 1px solid var(--rule);
+  padding: 0.45rem 0.6rem;
+  vertical-align: top;
+  text-align: left;
+}
+th {
+  background: var(--bg-soft);
+  font-family: "Helvetica Neue", "Arial", sans-serif;
+  font-weight: 600;
+  font-size: 0.85rem;
+  letter-spacing: 0.02em;
+}
+blockquote {
+  border-left: 3px solid var(--accent);
+  margin: 1rem 0;
+  padding: 0.2rem 0 0.2rem 0.9rem;
+  color: var(--muted);
+  font-style: italic;
+}
+code {
+  font-family: "Consolas", "Menlo", monospace;
+  font-size: 0.88em;
+  background: var(--bg-soft);
+  padding: 0.08em 0.3em;
+  border-radius: 3px;
+}
+/* Footnotes */
+.footnote {
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+sup a {
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 600;
+}
+.footnote, .footnotes {
+  margin-top: 2rem;
+  padding-top: 0.8rem;
+  border-top: 2px solid var(--rule);
+  font-size: 5px;
+  line-height: 1.15;
+  color: var(--muted);
+  word-break: break-word;
+}
+.footnote hr, .footnotes hr { display: none; }
+.footnote ol, .footnotes ol { margin-left: 1.1rem; padding-left: 0.3rem; }
+.footnote li, .footnotes li { margin-bottom: 0.3rem; }
+.footnote p, .footnotes p { margin: 0.15rem 0; font-size: inherit; }
+.footnote-ref, .footnote-backref { text-decoration: none; font-size: 0.85em; }
+/* Checkbox-like bullet for voting options */
+li:has(> strong:first-child) { list-style-type: none; }
+/* Print */
+@page {
+  size: Letter;
+  margin: 0.55in 0.6in;
+}
+@media print {
+  body { margin: 0; max-width: none; padding: 0; }
+  .cover { page-break-inside: avoid; }
+  h1, h2, h3 { page-break-after: avoid; }
+  table, blockquote { page-break-inside: avoid; }
+  tr { page-break-inside: avoid; }
+  a { color: inherit; text-decoration: none; }
+}
+.badge {
+  display: inline-block;
+  background: var(--accent);
+  color: #fff;
+  font-family: "Helvetica Neue", sans-serif;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  padding: 0.1rem 0.5rem;
+  border-radius: 2px;
+  vertical-align: middle;
+}
+
+</style>
+</head>
+<body>
+<div class="cover">
+  <div class="eyebrow">FNCE2510 &middot; The Finance of Buyouts and Acquisitions</div>
+  <div class="instructor">Prof. Lu Liu &middot; Live Case Study</div>
+  <h1>Master Source List</h1>
+  <p class="subtitle">M&A Live Case — Warner Bros. Discovery</p>
+</div>
+<p><em>All sources are public as of April 15, 2026. Each camp brief&rsquo;s footnotes reference these entries by number.</em></p>
+<hr>
+<h2 id="paramount-skydance-merger-pre-close">Paramount Skydance merger (pre-close)</h2>
+<p><strong>[N1]</strong> Netflix Investor Relations. Co-CEO structure (Sarandos / Peters). https://ir.netflix.net</p>
+<p><strong>[N2]</strong> Netflix &ldquo;builders, not buyers&rdquo; historical positioning. Multiple earnings call transcripts 2018–2024. See: https://ir.netflix.net/ir-overview/default.aspx</p>
+<p><strong>[N3]</strong> Deadline, &ldquo;Netflix CEOs Ted Sarandos and Greg Peters Weigh In on Media M&amp;A with WBD in Play,&rdquo; Oct 2025. https://deadline.com/2025/10/netflix-ceos-ted-sarandos-greg-peters-weigh-in-on-media-ma-with-wbd-in-play-1236593508/</p>
+<h2 id="netflixwbd-merger-agreement-dec-2025">Netflix–WBD merger agreement (Dec 2025)</h2>
+<p><strong>[N4]</strong> Netflix press release, &ldquo;Netflix to Acquire Warner Bros. Following Discovery Global Separation,&rdquo; Dec 5, 2025. https://about.netflix.com/en/news/netflix-to-acquire-warner-bros</p>
+<p><strong>[N5]</strong> Variety, &ldquo;Netflix to Acquire Warner Bros. in $82.7 Billion Deal,&rdquo; Dec 5, 2025. https://variety.com/2025/tv/news/netflix-to-acquire-warner-bros-82-7-billion-deal-1236601034/</p>
+<p><strong>[N6]</strong> CNBC, &ldquo;Netflix Warner Bros. Discovery deal,&rdquo; Dec 5, 2025. https://www.cnbc.com/2025/12/05/neflix-warner-bros-discovery-deal.html</p>
+<p><strong>[N7]</strong> CNN, &ldquo;Netflix deal Warner Bros.,&rdquo; Dec 5, 2025. https://www.cnn.com/2025/12/05/media/netflix-deal-warner-bros</p>
+<p><strong>[N8]</strong> WBD 8-K filing, Dec 5, 2025 (merger agreement with Netflix). https://ir.wbd.com</p>
+<p><strong>[N9]</strong> Hollywood Reporter, &ldquo;Netflix CEOs Outline Warner Bros. Deal,&rdquo; Dec 2025. https://www.hollywoodreporter.com/business/business-news/netflix-ceos-outline-warner-bros-deal-hollywood-concerns-1236443159/</p>
+<h2 id="paramounts-hostile-tender-and-rejection-dec-2025">Paramount&rsquo;s hostile tender and rejection (Dec 2025)</h2>
+<p><strong>[N10]</strong> WBD press release, &ldquo;Warner Bros. Discovery Board of Directors Unanimously Recommends Shareholders Reject Paramount Tender Offer,&rdquo; Dec 17, 2025. https://ir.wbd.com/news-and-events/financial-news/financial-news-details/2025/Warner-Bros&ndash;Discovery-Board-of-Directors-Unanimously-Recommends-Shareholders-Reject-Paramount-Tender-Offer/default.aspx</p>
+<p><strong>[N11]</strong> CNBC, &ldquo;WBD board Paramount Skydance reject value,&rdquo; Dec 17, 2025. https://www.cnbc.com/2025/12/17/wbd-board-paramount-skydance-reject-value.html</p>
+<h2 id="paramounts-revised-superior-offer-feb-2026">Paramount&rsquo;s revised superior offer (Feb 2026)</h2>
+<p><strong>[N12]</strong> Axios, &ldquo;Paramount Warner Bros. Discovery,&rdquo; Feb 24, 2026. https://www.axios.com/2026/02/24/paramount-warner-bros-discovery</p>
+<p><strong>[N13]</strong> Variety, &ldquo;Paramount Skydance Larry Ellison Irrevocable Personal Guarantee Warner Bros. Discovery,&rdquo; Dec 2025. https://variety.com/2025/tv/news/paramount-skydance-larry-ellison-irrevocable-personal-guarantee-warner-bros-discovery-1236614728/</p>
+<p><strong>[N14]</strong> Variety, &ldquo;Netflix Declines Raise Bid Warner Bros. Discovery,&rdquo; Feb 26, 2026. https://variety.com/2026/tv/news/netflix-declines-raise-bid-warner-bros-discovery-1236674149/</p>
+<p><strong>[N15]</strong> Variety, &ldquo;Paramount Skydance Funding Saudi Arabia Qatar Abu Dhabi Funds,&rdquo; April 2026. https://variety.com/2026/tv/news/paramount-skydance-funding-saudi-arabia-qatar-abu-dhabi-funds-warner-bros-deal-1236709251/</p>
+<p><strong>[N16]</strong> Deadline, &ldquo;Paramount WBD Merger Foreign Backing Gulf Funds Deal,&rdquo; April 2026. https://deadline.com/2026/04/paramount-wbd-merger-foreign-backing-gulf-funds-deal-1236780058/</p>
+<h2 id="netflix-financial-profile">Netflix financial profile</h2>
+<p><strong>[N17]</strong> Variety, &ldquo;Netflix Q4 2025 Financial Earnings Subscribers,&rdquo; Jan 2026. https://variety.com/2026/tv/news/netflix-q4-2025-financial-earnings-subscribers-1236635615/</p>
+<p><strong>[N18]</strong> Hollywood Reporter, &ldquo;Netflix Q4 2025 Earnings Results Passes 325 Million Subs.&rdquo; https://www.hollywoodreporter.com/tv/tv-news/netflix-q4-2025-earnings-results-passes-325-million-subs-1236478604/</p>
+<h2 id="wbd-financial-profile">WBD financial profile</h2>
+<p><strong>[N19]</strong> WBD press release, &ldquo;Warner Bros. Discovery Reports Fourth Quarter and Full Year 2025 Results.&rdquo; https://www.wbd.com/news/warner-bros-discovery-reports-fourth-quarter-and-full-year-2025-results</p>
+<p><strong>[N20]</strong> Variety, &ldquo;HBO Max Subscribers 132 Million Warner Bros. Discovery Earnings,&rdquo; Feb 2026. https://variety.com/2026/film/news/hbo-max-subscribers-132-million-warner-bros-discovery-earnings-1236673104/</p>
+<p><strong>[N21]</strong> WBD press release, &ldquo;Warner Bros. Discovery Sets Shareholder Meeting Date April 23, 2026 to Approve Transaction.&rdquo; https://www.wbd.com/news/warner-bros-discovery-sets-shareholder-meeting-date-april-23-2026-approve-transaction</p>
+<p><strong>[N22]</strong> CNBC / MoffettNathanson analyst commentary on Paramount and Netflix battle to acquire WBD, Feb 2026. https://www.cnbc.com/video/2026/02/23/moffettnathansons-robert-fishman-on-paramount-and-netflixs-battle-to-acquire-wbd.html</p>
+<h2 id="antitrust-precedents">Antitrust precedents</h2>
+<p><strong>[N23]</strong> Wikipedia: Acquisition of 21st Century Fox by Disney (Disney–Fox). https://en.wikipedia.org/wiki/Acquisition_of_21st_Century_Fox_by_Disney</p>
+<p><strong>[N24]</strong> Wikipedia: Acquisition of Time Warner by AT&amp;T. https://en.wikipedia.org/wiki/Acquisition_of_Time_Warner_by_AT%26T</p>
+<h2 id="netflix-cfo-commentary-on-walking-away">Netflix CFO commentary on walking away</h2>
+<p><strong>[N25]</strong> Variety, &ldquo;Netflix Warner Bros. Deal 2.8 Billion in Our Pocket CFO Says,&rdquo; March 2026. https://variety.com/2026/tv/news/netflix-warner-bros-deal-2-8-billion-in-our-pocket-cfo-says-1236679712/</p>
+<h2 id="foreign-ownership-scrutiny">Foreign ownership scrutiny</h2>
+<p><strong>[N26]</strong> Variety, &ldquo;Senators Demand FCC Foreign Investment Review Paramount Warner Bros. Deal,&rdquo; April 2026. https://variety.com/2026/tv/news/senators-demand-fcc-foreign-investment-review-paramount-warner-bros-deal-1236696679/</p>
+<p><strong>[N27]</strong> NBC News, &ldquo;Warner Bros. Discovery Paramount Democratic Lawmakers.&rdquo; https://www.nbcnews.com/business/media/warner-bros-discovery-paramount-democratic-lawmakers-rcna260947</p>
+<h2 id="wbd-split-plan">WBD split plan</h2>
+<p><strong>[N28]</strong> WBD press release, &ldquo;Warner Bros. Discovery Separate Two Leading Media Companies,&rdquo; June 9, 2025. https://www.wbd.com/news/warner-bros-discovery-separate-two-leading-media-companies</p>
+<p><strong>[N29]</strong> Hollywood Reporter, &ldquo;Warner Bros. Discovery Debt Billions to TV Networks Company.&rdquo; https://www.hollywoodreporter.com/business/business-news/warner-bros-discovery-debt-billions-to-tv-networks-company-1236259848/</p>
+<h2 id="paramounts-approach-to-wbd">Paramount&rsquo;s approach to WBD</h2>
+<p><strong>[N30]</strong> CNBC, &ldquo;Paramount Skydance Warner Bros. Discovery Bid Update,&rdquo; Sept 19, 2025. https://www.cnbc.com/2025/09/19/paramount-skydance-warner-bros-discovery-bid-update.html</p>
+<p><strong>[N31]</strong> Deadline, &ldquo;Paramount Netflix Comcast Submit WBD Bids,&rdquo; Nov 2025. https://deadline.com/2025/11/paramount-netflix-comcast-submit-wbd-bids-1236625396/</p>
+<h2 id="fcc-and-regulatory-posture">FCC and regulatory posture</h2>
+<p><strong>[N32]</strong> CNBC, &ldquo;FCC Chair Brendan Carr WBD Paramount Merger Deal Netflix,&rdquo; Mar 3, 2026. https://www.cnbc.com/2026/03/03/fcc-chair-brendan-carr-wbd-paramount-merger-deal-netflix.html</p>
+<h2 id="industry-opposition">Industry opposition</h2>
+<p><strong>[N33]</strong> Deadline, &ldquo;Paramount Warner Bros. Merger Reactions,&rdquo; Feb 2026. https://deadline.com/2026/02/paramount-warner-bros-merger-reactions-1236738004/</p>
+<p><strong>[N34]</strong> Hollywood Reporter, &ldquo;Top Theater Chief Paramount Warner Bros. Merger.&rdquo; https://www.hollywoodreporter.com/news/general-news/top-theater-chief-paramount-warner-bros-merger-1236563798/</p>
+<p><strong>[N35]</strong> Bloomberg / Business Upturn, UK Competition Authorities May Investigate Paramount&rsquo;s $110 Billion Acquisition. https://www.businessupturn.com/entertainment/uk-competition-authorities-may-investigate-paramounts-110-billion-acquisition-of-warner-bros-discovery-full-story-of-the-deal-explained/</p>
+<h2 id="ticking-fee">Ticking fee</h2>
+<p><strong>[N36]</strong> Variety, &ldquo;Paramount Skydance Pay Warner Bros. Discovery Shareholders Deal Not Completed End of 2026.&rdquo; https://variety.com/2026/biz/news/paramount-skydance-pay-warner-bros-discovery-shareholders-deal-not-completed-end-of-2026-1236658043/</p>
+<h2 id="wbd-history">WBD history</h2>
+<p><strong>[N38]</strong> Wikipedia: Warner Bros. Discovery (formation history). https://en.wikipedia.org/wiki/Warner_Bros._Discovery</p>
+<h2 id="wbd-segment-financials">WBD segment financials</h2>
+<p><strong>[N39]</strong> TheWrap, &ldquo;Warner Bros. Discovery earnings Q4 2025.&rdquo; https://www.thewrap.com/industry-news/business/warner-bros-discovery-earnings-q4-2025/</p>
+<h2 id="wbd-split-details">WBD split details</h2>
+<p><strong>[N40]</strong> CNN, &ldquo;Warner Bros. Discovery split,&rdquo; June 9, 2025. https://www.cnn.com/2025/06/09/media/warner-bros-discovery-split</p>
+<p><strong>[N41]</strong> Hollywood Reporter, &ldquo;Warner Bros. Discovery Split Two Streaming Studios Networks.&rdquo; https://www.hollywoodreporter.com/business/business-news/warner-bros-discovery-split-two-streaming-studios-networks-1236259800/</p>
+<p><strong>[N42]</strong> WBD IR, Warner Bros. Discovery to Separate into Two Leading Media Companies. https://ir.corporate.discovery.com/news-and-events/financial-news/financial-news-details/2025/Warner-Bros&ndash;Discovery-to-Separate-into-Two-Leading-Media-Companies/default.aspx</p>
+<h2 id="three-way-auction">Three-way auction</h2>
+<p><strong>[N43]</strong> CNBC, &ldquo;Warner Bros. Discovery WBD bids Paramount Comcast Netflix,&rdquo; Nov 21, 2025. https://www.cnbc.com/2025/11/21/warner-bros-discovery-wbd-bids-paramount-comcast-netflix.html</p>
+<h2 id="industry-open-letter">Industry open letter</h2>
+<p><strong>[N44]</strong> Spectrum News, &ldquo;More than 1,400 Hollywood figures sign letter opposing Paramount WBD merger,&rdquo; April 14, 2026. https://mynews13.com/fl/orlando/entertainment/2026/04/14/more-than-1-400-hollywood-figures-sign-letter-opposing-paramount-wbd-merger</p>
+<h2 id="antitrust-status">Antitrust status</h2>
+<p><strong>[N45]</strong> DOJ Antitrust Division public statements on Paramount-WBD review.</p>
+<h2 id="delaware-revlon-doctrine">Delaware Revlon doctrine</h2>
+<p><strong>[N46]</strong> <em>Revlon, Inc. v. MacAndrews &amp; Forbes Holdings</em>, 506 A.2d 173 (Del. 1986). Delaware Supreme Court — board duty to maximize shareholder value in change-of-control transactions.</p>
+<h2 id="paramount-skydance-merger-close">Paramount Skydance merger close</h2>
+<p><strong>[N47]</strong> Deadline, &ldquo;Paramount Skydance Merger Closes David Ellison,&rdquo; Aug 7, 2025. https://deadline.com/2025/08/paramount-skydance-merger-closes-david-ellison-1236481065/</p>
+<p><strong>[N48]</strong> Variety, &ldquo;David Ellison Full Control Merged Paramount Skydance Filing.&rdquo; https://variety.com/2024/biz/news/david-ellison-full-control-merged-paramount-skydance-filing-1236194255/</p>
+<h2 id="paramount-skydance-q4-2025">Paramount Skydance Q4 2025</h2>
+<p><strong>[N49]</strong> TheWrap, &ldquo;Paramount earnings Q4 2025.&rdquo; https://www.thewrap.com/industry-news/business/paramount-earnings-q4-2025/</p>
+<h2 id="combined-streaming-bundle">Combined streaming bundle</h2>
+<p><strong>[N50]</strong> Industry analysis compiled from [N17], [N19], [N49]; see also GuruFocus synthesis on Paramount-WBD streaming plan. https://www.gurufocus.com/news/8792637/paramount-skydance-psky-acquisition-of-warner-bros-discovery-wbd-faces-minimal-fcc-oversight</p>
+<h2 id="sports-portfolio">Sports portfolio</h2>
+<p><strong>[N51]</strong> Front Office Sports, &ldquo;Paramount WBD sports portfolio.&rdquo; https://frontofficesports.com/paramount-wbd-sports-portfolio/ ; Awful Announcing, &ldquo;Paramount purchase Warner Bros. Discovery sports fans CBS.&rdquo; https://awfulannouncing.com/tnt-sports/paramount-purchase-warner-bros-discovery-sports-fans-cbs.html</p>
+<h2 id="integration-slate-plans">Integration / slate plans</h2>
+<p><strong>[N52]</strong> GuruFocus / Paramount Skydance investor communications on HBO Max + Paramount+ combined service and 30+ films/year slate. https://www.gurufocus.com/news/8792637/paramount-skydance-psky-acquisition-of-warner-bros-discovery-wbd-faces-minimal-fcc-oversight</p>
+<h2 id="analyst-commentary">Analyst commentary</h2>
+<p><strong>[N53]</strong> Hollywood Reporter, &ldquo;Warner Bros. Discovery Paramount Merger Wall Street Doubts.&rdquo; https://www.hollywoodreporter.com/business/business-news/warner-bros-discovery-paramount-merger-wall-street-doubts-1235773951/</p>
+<h2 id="paramount-skydance-q4-earnings">Paramount Skydance Q4 earnings</h2>
+<p><strong>[N54]</strong> Deadline, &ldquo;Paramount Q4 2025 Earnings David Ellison Warner Bros. Discovery.&rdquo; https://deadline.com/2026/02/paramount-q4-2025-earnings-david-ellison-warner-bros-discovery-1236735953/</p>
+<hr>
+<h2 id="verification-notes">Verification notes</h2>
+<p><strong>Fact-checked as of April 15, 2026</strong> against public reporting. The following items are flagged as rumored or uncertain in the underlying reporting:</p>
+<ol>
+<li><strong>Bryan Lourd / CAA formal advisory role</strong> — not confirmed in primary reporting. Removed from all briefs.</li>
+<li><strong>Post-merger execution of WBD&rsquo;s June 2025 split plan</strong> — primary sources describe Paramount acquiring WBD in its entirety; the ultimate structural outcome post-close is not fully disclosed as of the freeze date.</li>
+<li><strong>Tencent&rsquo;s final role in financing</strong> — shifted between Dec 2025 (dropped from consortium) and April 2026 (reinstated). Briefs reflect the April 2026 state.</li>
+<li><strong>Ticking fee magnitude</strong> — WBD&rsquo;s own release cites $0.25/share/quarter; Variety described ~$650M/quarter. These reconcile approximately (~2.48B shares × $0.25 ≈ $620M/quarter).</li>
+<li><strong>Netflix and WBD market caps</strong> — move with the deal spread; briefs cite operating metrics rather than point-in-time market caps.</li>
+</ol>
+</body>
+</html>

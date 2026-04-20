@@ -1,0 +1,502 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NETFLIX CAMP — Paramount / WBD / Netflix Case</title>
+<style>
+
+:root {
+  --ink: #1a1a1a;
+  --muted: #555;
+  --rule: #e0e0e0;
+  --accent: #E50914;
+  --bg-soft: #fafafa;
+}
+* { box-sizing: border-box; }
+html { font-size: 16px; }
+body {
+  font-family: "Georgia", "Cambria", "Times New Roman", serif;
+  color: var(--ink);
+  line-height: 1.55;
+  max-width: 7.5in;
+  margin: 0.6in auto 0.6in;
+  padding: 0 0.25in;
+  background: #fff;
+  -webkit-font-smoothing: antialiased;
+}
+.cover {
+  border-left: 6px solid var(--accent);
+  padding: 0.6rem 1.1rem 0.9rem;
+  margin: 0 0 1.5rem;
+  background: var(--bg-soft);
+}
+.cover .eyebrow {
+  font-family: "Helvetica Neue", "Arial", sans-serif;
+  font-size: 0.78rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent);
+  font-weight: 700;
+  margin-bottom: 0.2rem;
+}
+.cover .instructor {
+  font-family: "Helvetica Neue", "Arial", sans-serif;
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  color: var(--muted);
+  margin-bottom: 0.45rem;
+}
+.cover h1 {
+  font-family: "Helvetica Neue", "Arial", sans-serif;
+  color: var(--accent);
+  font-size: 1.8rem;
+  font-weight: 800;
+  line-height: 1.1;
+  margin: 0 0 0.3rem;
+  letter-spacing: -0.01em;
+}
+.cover .subtitle {
+  font-size: 0.95rem;
+  color: var(--muted);
+  font-style: italic;
+  margin: 0;
+}
+h1, h2, h3, h4 {
+  font-family: "Helvetica Neue", "Arial", sans-serif;
+  color: var(--ink);
+  line-height: 1.25;
+}
+h1 { font-size: 1.55rem; margin-top: 2rem; border-bottom: 2px solid var(--accent); padding-bottom: 0.3rem; }
+h2 { font-size: 1.25rem; margin-top: 1.8rem; color: var(--accent); }
+h3 { font-size: 1.05rem; margin-top: 1.3rem; }
+h4 { font-size: 0.95rem; margin-top: 1rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); }
+p, li { font-size: 0.98rem; }
+p { margin: 0.5rem 0 0.9rem; }
+ul, ol { margin: 0.4rem 0 0.9rem 1.3rem; padding: 0; }
+li { margin-bottom: 0.3rem; }
+strong { color: #000; }
+em { color: #333; }
+hr {
+  border: none;
+  height: 1px;
+  background: var(--rule);
+  margin: 1.5rem 0;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0.8rem 0 1.2rem;
+  font-size: 0.92rem;
+}
+th, td {
+  border: 1px solid var(--rule);
+  padding: 0.45rem 0.6rem;
+  vertical-align: top;
+  text-align: left;
+}
+th {
+  background: var(--bg-soft);
+  font-family: "Helvetica Neue", "Arial", sans-serif;
+  font-weight: 600;
+  font-size: 0.85rem;
+  letter-spacing: 0.02em;
+}
+blockquote {
+  border-left: 3px solid var(--accent);
+  margin: 1rem 0;
+  padding: 0.2rem 0 0.2rem 0.9rem;
+  color: var(--muted);
+  font-style: italic;
+}
+code {
+  font-family: "Consolas", "Menlo", monospace;
+  font-size: 0.88em;
+  background: var(--bg-soft);
+  padding: 0.08em 0.3em;
+  border-radius: 3px;
+}
+/* Footnotes */
+.footnote {
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+sup a {
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 600;
+}
+.footnote, .footnotes {
+  margin-top: 2rem;
+  padding-top: 0.8rem;
+  border-top: 2px solid var(--rule);
+  font-size: 5px;
+  line-height: 1.15;
+  color: var(--muted);
+  word-break: break-word;
+}
+.footnote hr, .footnotes hr { display: none; }
+.footnote ol, .footnotes ol { margin-left: 1.1rem; padding-left: 0.3rem; }
+.footnote li, .footnotes li { margin-bottom: 0.3rem; }
+.footnote p, .footnotes p { margin: 0.15rem 0; font-size: inherit; }
+.footnote-ref, .footnote-backref { text-decoration: none; font-size: 0.85em; }
+/* Checkbox-like bullet for voting options */
+li:has(> strong:first-child) { list-style-type: none; }
+/* Print */
+@page {
+  size: Letter;
+  margin: 0.55in 0.6in;
+}
+@media print {
+  body { margin: 0; max-width: none; padding: 0; }
+  .cover { page-break-inside: avoid; }
+  h1, h2, h3 { page-break-after: avoid; }
+  table, blockquote { page-break-inside: avoid; }
+  tr { page-break-inside: avoid; }
+  a { color: inherit; text-decoration: none; }
+}
+.badge {
+  display: inline-block;
+  background: var(--accent);
+  color: #fff;
+  font-family: "Helvetica Neue", sans-serif;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  padding: 0.1rem 0.5rem;
+  border-radius: 2px;
+  vertical-align: middle;
+}
+
+</style>
+</head>
+<body>
+<div class="cover">
+  <div class="eyebrow">FNCE2510 &middot; The Finance of Buyouts and Acquisitions</div>
+  <div class="instructor">Prof. Lu Liu &middot; Live Case Study</div>
+  <h1>NETFLIX CAMP</h1>
+  <p class="subtitle">Confidential briefing — M&A live case study</p>
+</div>
+<p><em>Confidential. For use in Buyouts &amp; Acquisitions live case study. All facts public; sources in footnotes. Case frozen at February 21, 2026.</em></p>
+<hr>
+<h2 id="1-who-you-are">1. Who you are</h2>
+<p>You are representing <strong>Netflix, Inc.</strong> — the world&rsquo;s largest subscription streaming service.</p>
+<ul>
+<li><strong>CEOs (Co-CEOs):</strong> Ted Sarandos (Content) and Greg Peters (Operations/Product)<sup id="fnref:1"><a class="footnote-ref" href="#fn:1">1</a></sup></li>
+<li><strong>Founder and Executive Chairman:</strong> Reed Hastings</li>
+<li><strong>CFO:</strong> Spencer Neumann</li>
+<li><strong>Listing:</strong> NASDAQ: NFLX</li>
+<li><strong>Headquarters:</strong> Los Gatos, California</li>
+</ul>
+<p>Your identity for 15 years has been <em>&ldquo;builders, not buyers.&rdquo;</em><sup id="fnref:2"><a class="footnote-ref" href="#fn:2">2</a></sup> You have historically avoided large-scale corporate M&amp;A, preferring to acquire IP and capability (Millarworld, Scanline VFX, Roald Dahl Story Company) and to build original content at industrial scale.</p>
+<p>On <strong>December 5, 2025</strong>, you publicly reversed that posture when you signed a definitive merger agreement to acquire the <strong>Warner Bros. Studios + HBO Max</strong> business of Warner Bros. Discovery (WBD) for an enterprise value of <strong>$82.7 billion</strong> (equity value <strong>$72 billion</strong>).<sup id="fnref:3"><a class="footnote-ref" href="#fn:3">3</a></sup></p>
+<p>You are now defending that signed agreement against a hostile counter-bid from Paramount Skydance.</p>
+<hr>
+<h2 id="2-your-strategic-situation-as-of-february-21-2026">2. Your strategic situation as of February 21, 2026</h2>
+<ul>
+<li>Your Dec 5 deal was structured to acquire WBD&rsquo;s &ldquo;Streaming &amp; Studios&rdquo; entity <em>after</em> WBD separated its &ldquo;Global Networks&rdquo; business (Discovery, CNN, TNT Sports U.S.) in Q3 2026.<sup id="fnref:4"><a class="footnote-ref" href="#fn:4">4</a></sup></li>
+<li>Consideration: <strong>$23.25 in cash + $4.50 in Netflix stock</strong> per WBD share, blended value approximately <strong>$27.75/share</strong> at signing.<sup id="fnref2:3"><a class="footnote-ref" href="#fn:3">3</a></sup></li>
+<li>Termination fee payable by WBD if it accepts a superior bid: <strong>$2.8 billion</strong>.<sup id="fnref:5"><a class="footnote-ref" href="#fn:5">5</a></sup></li>
+<li><strong>Three days after you signed</strong>, Paramount Skydance launched a hostile all-cash tender at <strong>$30/share</strong>; WBD&rsquo;s board unanimously rejected it on Dec 17, 2025, partly because the Ellison family (David Ellison, Paramount&rsquo;s CEO, and his father Larry Ellison, Oracle co-founder and the deal&rsquo;s ultimate financier) had not yet provided an unconditional backstop.<sup id="fnref:6"><a class="footnote-ref" href="#fn:6">6</a></sup></li>
+<li><strong>On February 17, 2026</strong>, under mounting shareholder pressure, WBD asked you to grant a contractual waiver allowing them to engage with Paramount on a revised bid. You granted it.<sup id="fnref:7"><a class="footnote-ref" href="#fn:7">7</a></sup></li>
+<li><strong>On or around February 19–20, 2026</strong>, Paramount raised its offer to <strong>$31.00/share all-cash</strong> with a <strong>Larry Ellison $40.4 billion irrevocable personal guarantee</strong> and debt backing that includes ~$24 billion from Saudi, Qatari, and Abu Dhabi sovereign wealth funds, plus a reinstated Tencent commitment.<sup id="fnref:8"><a class="footnote-ref" href="#fn:8">8</a></sup></li>
+<li>The WBD board has <strong>not yet</strong> declared Paramount&rsquo;s revised offer a <strong>&ldquo;Superior Proposal&rdquo;</strong> (the contractual trigger in your merger agreement that lets WBD terminate and switch if a third-party bid is materially better and reasonably likely to close). Once they do declare it, you have a short match period — 3–5 business days — to either match Paramount&rsquo;s terms or waive match rights.</li>
+</ul>
+<p><strong>The question on the table today:</strong> Do you raise your bid, stand pat, or walk away with the $2.8B breakup fee?</p>
+<hr>
+<h2 id="3-key-financials-public">3. Key financials (public)</h2>
+<h3 id="netflix-fy-20259">Netflix (FY 2025)<sup id="fnref:9"><a class="footnote-ref" href="#fn:9">9</a></sup></h3>
+<table>
+<thead>
+<tr>
+<th>Metric</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Paid memberships (year-end)</td>
+<td>325+ million</td>
+</tr>
+<tr>
+<td>Q4 2025 revenue</td>
+<td>$12.05B (+17.6% YoY)</td>
+</tr>
+<tr>
+<td>FY 2025 free cash flow</td>
+<td>$9.5B</td>
+</tr>
+<tr>
+<td>Cash &amp; equivalents (Dec 31, 2025)</td>
+<td>$9.03B</td>
+</tr>
+<tr>
+<td>Planned 2026 content spend</td>
+<td>~$20B</td>
+</tr>
+</tbody>
+</table>
+<h3 id="what-you-are-buying-wbd-streaming-studios-fy-202510">What you are buying: WBD Streaming &amp; Studios (FY 2025)<sup id="fnref:10"><a class="footnote-ref" href="#fn:10">10</a></sup></h3>
+<table>
+<thead>
+<tr>
+<th>Metric</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>HBO Max subscribers (end Q4 2025)</td>
+<td>131.6M</td>
+</tr>
+<tr>
+<td>Q4 2025 WBD revenue (consolidated)</td>
+<td>$9.5B</td>
+</tr>
+<tr>
+<td>Assets in Streaming &amp; Studios</td>
+<td>Warner Bros. TV, WB Motion Picture Group, DC Studios, HBO, HBO Max, Warner Bros. Games, Burbank &amp; Leavesden facilities, TNT Sports International</td>
+</tr>
+</tbody>
+</table>
+<h3 id="the-offer-math">The offer math</h3>
+<ul>
+<li><strong>Your signed deal:</strong> $72B equity / $82.7B EV — paid in cash + Netflix stock</li>
+<li><strong>Paramount&rsquo;s revised deal:</strong> <strong>$110.9B EV at $31/share all-cash</strong> — a <strong>147% premium to WBD&rsquo;s unaffected $12.54 share price</strong>.<sup id="fnref:11"><a class="footnote-ref" href="#fn:11">11</a></sup></li>
+<li>Spread between the two offers: roughly <strong>$3.25/share</strong> in headline value, but all-cash vs. cash-plus-stock has a different risk profile.</li>
+</ul>
+<hr>
+<h2 id="4-the-bull-case-for-doing-keeping-this-deal">4. The bull case for doing / keeping this deal</h2>
+<p>Arguments you should be ready to make — to the WBD board, to your own shareholders, and in cross-examination:</p>
+<ol>
+<li><strong>One-time generational asset.</strong> HBO, Warner Bros. Studios, and DC are the most valuable still-public content library left. If you don&rsquo;t buy this now, your next chance is never.</li>
+<li><strong>Content library compounds.</strong> The back catalog (<em>Harry Potter, Lord of the Rings, DC, Friends, Game of Thrones</em>) feeds Netflix&rsquo;s algorithmic retention flywheel. Library hours watched is already a structural competitive advantage for Netflix.<sup id="fnref:12"><a class="footnote-ref" href="#fn:12">12</a></sup></li>
+<li><strong>HBO brand and talent.</strong> HBO is a unique creative institution. Owning it ends the multi-hundred-million-dollar annual fees Netflix currently pays HBO/WB to license back-catalog shows, and gives Netflix a premium-programming lane distinct from &ldquo;Netflix Originals.&rdquo;</li>
+<li><strong>Theatrical presence.</strong> Warner Bros. Studios gives Netflix a real theatrical release machine — 30+ films/year — that it has never built organically. This matters for prestige, awards, and talent attraction.</li>
+<li><strong>Consumer math.</strong> Even at $82.7B, you&rsquo;re paying roughly $630 per current HBO Max subscriber. Your LTV per sub (lifetime value — the total margin a subscriber produces over their expected tenure) is well above that on a 10-year horizon.</li>
+<li><strong>No antitrust overlap in core product.</strong> Netflix and HBO Max compete head-to-head, but the combined share of U.S. streaming time is still well below cable&rsquo;s peak. The Disney–Fox precedent (2019) cleared with only RSN divestitures.<sup id="fnref:13"><a class="footnote-ref" href="#fn:13">13</a></sup></li>
+<li><strong>Financing is clean.</strong> You are investment-grade, have $9B+ in cash and $9.5B in annual FCF, and are using your own balance sheet and stock — not sovereign debt, not a personal Ellison guarantee. That closes faster and with less political heat.</li>
+</ol>
+<hr>
+<h2 id="5-the-bear-case-your-walk-away-terms">5. The bear case / your walk-away terms</h2>
+<p>Arguments against — the ones you should be <em>prepared</em> to hear, and have answers for:</p>
+<ol>
+<li><strong>&ldquo;Builders, not buyers&rdquo; reversal.</strong> You spent 15 years telling investors you would never do this. Sarandos, October 2025: <em>&ldquo;We&rsquo;ve been very clear in the past that we have no interest in owning legacy media networks, so there is no change there.&rdquo;</em><sup id="fnref:14"><a class="footnote-ref" href="#fn:14">14</a></sup> Six weeks later you signed an $82.7B deal. The credibility cost is real.</li>
+<li><strong>Integration risk at scale.</strong> Netflix has never integrated a company this large. Cultural fit with HBO — a premium, writer-driven, traditional Hollywood institution — is not obvious.</li>
+<li><strong>Content spend displacement.</strong> Every dollar spent on WBD assets is a dollar not spent on original content. Originals are your competitive moat.</li>
+<li><strong>Price discipline.</strong> Paramount&rsquo;s $31 all-cash puts a hard ceiling on your willingness to pay. If you raise to $33, you are paying ~20% more than the $27.75 you just committed to on Dec 5 — your own anchor.</li>
+<li><strong>Regulatory asymmetry.</strong> A Netflix + WB combination creates the single largest English-language streaming library on earth. DOJ scrutiny could be material, and Judge Leon&rsquo;s 2018 AT&amp;T–TW ruling is not binding on how the current DOJ will approach your deal.<sup id="fnref:15"><a class="footnote-ref" href="#fn:15">15</a></sup></li>
+<li><strong>The $2.8B walk is real money.</strong> Spencer Neumann (CFO) has signaled internal comfort with the walk option: <em>&ldquo;$2.8 billion in our pocket that we didn&rsquo;t have a few weeks ago.&rdquo;</em><sup id="fnref:16"><a class="footnote-ref" href="#fn:16">16</a></sup></li>
+</ol>
+<h3 id="your-walk-away-calculus">Your walk-away calculus</h3>
+<ul>
+<li>You will walk if Paramount raises past <strong>$32/share</strong> unless you see specific integration or tax synergies worth &gt;$5B in PV that Paramount cannot replicate.</li>
+<li>You will <strong>not</strong> raise above $33/share. Full stop. Paramount&rsquo;s debt stack and political exposure are their problem.</li>
+<li>If you walk, you pocket $2.8B, retain full content budget, and watch Paramount absorb integration and regulatory risk for 18+ months.</li>
+</ul>
+<hr>
+<h2 id="6-your-negotiating-posture-and-red-lines">6. Your negotiating posture and red lines</h2>
+<ul>
+<li><strong>Do not engage in a bidding war.</strong> Price discipline is the message to both WBD and your own investors. Every dollar matters.</li>
+<li><strong>Emphasize deal certainty and speed.</strong> Your FCC/DOJ path is cleaner: no foreign sovereign backers, no Saudi PIF $10B tranche, no Senate Democrat letter demanding foreign-investment review.<sup id="fnref:17"><a class="footnote-ref" href="#fn:17">17</a></sup></li>
+<li><strong>Red lines:</strong></li>
+<li>No offer above $33/share.</li>
+<li>No converting to all-cash. To match Paramount&rsquo;s all-cash structure, Netflix would have to take on significant debt — and Netflix&rsquo;s own investors hold a growth stock, not a leveraged acquirer.</li>
+<li>No dropping the Q3 2026 Global Networks separation requirement. You do not want CNN, TNT U.S., or Discovery linear cable.</li>
+</ul>
+<hr>
+<h2 id="7-topic-prep-your-groups-deliberation-guide">7. Topic Prep — your group&rsquo;s deliberation guide</h2>
+<p>Your group picks <strong>ONE</strong> of the five topics below. Coordinate within your Netflix camp so every topic is covered by at least one group. For your chosen topic, prepare two things:</p>
+<ol>
+<li><strong>A 2-minute statement</strong> — what your camp will argue when called. Your role (lead 1st or rebut 2nd) is fixed per topic; see the running-order table below.</li>
+<li><strong>Your defense</strong> — how you handle the cross-examination questions the other camps will press you with on this topic. See <strong>§9</strong>, which is organized topic-by-topic.</li>
+</ol>
+<p>Each topic below is framed from Netflix&rsquo;s POV. Use the deliberation prompts to build your statement; use §9 to rehearse your defense.</p>
+<h3 id="running-order-rebuttal-prep">Running order &amp; rebuttal prep</h3>
+<p>Netflix <strong>leads</strong> on A, C, E and <strong>rebuts</strong> on B, D. When rebutting, you don&rsquo;t need Paramount&rsquo;s brief — the public facts are the same. You just need to know what Paramount will claim and where your counter-ammunition lives in <em>your own</em> brief.</p>
+<table>
+<thead>
+<tr>
+<th>Topic</th>
+<th>Netflix role</th>
+<th>What Paramount (lead) will claim</th>
+<th>Your counter-ammunition</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A · Why this deal?</td>
+<td><strong>LEAD (1st)</strong></td>
+<td><em>(you go first — prep for cross-exam, not rebuttal)</em></td>
+<td>§4 (generational asset, content library, HBO brand, theatrical presence)</td>
+</tr>
+<tr>
+<td>B · Right price?</td>
+<td><strong>REBUT (2nd)</strong></td>
+<td>&ldquo;$31 all-cash beats your $27.75 blended. Ellison&rsquo;s $40.4B personal guarantee makes it real.&rdquo;</td>
+<td>§4 (per-subscriber economics), §5 (price discipline), §6 (our cleaner close is worth a lower headline price)</td>
+</tr>
+<tr>
+<td>C · Can it close?</td>
+<td><strong>LEAD (1st)</strong></td>
+<td><em>(you go first)</em></td>
+<td>§4 (no antitrust overlap in core product), §5 (regulatory asymmetry)</td>
+</tr>
+<tr>
+<td>D · Integration?</td>
+<td><strong>REBUT (2nd)</strong></td>
+<td>&ldquo;Paramount+ + HBO Max = 210M+ subs day one. CBS + TNT sports. $3B cumulative synergies by 2027.&rdquo;</td>
+<td>§4 (content library, HBO brand, theatrical), §5 (Paramount integration risk — just closed Skydance 6 months ago)</td>
+</tr>
+<tr>
+<td>E · When to walk?</td>
+<td><strong>LEAD (1st)</strong></td>
+<td><em>(you go first)</em></td>
+<td>§5 walk-away calculus, §6 red lines</td>
+</tr>
+</tbody>
+</table>
+<h3 id="7a-why-this-deal-why-now-strategic-rationale">7A · &ldquo;Why this deal, why now?&rdquo;  <em>(Strategic rationale)</em></h3>
+<p>You defend Netflix&rsquo;s pivot from &ldquo;builders, not buyers&rdquo; to a signed $82.7B agreement in under two months.</p>
+<p>Deliberate:
+1. What specifically changed between Oct 2025 (Sarandos: <em>&ldquo;no change there&rdquo;</em>) and Dec 5, 2025 (deal signed)?
+2. Is HBO + WB Studios + DC a generational asset — or a late panic buy at a market top?
+3. One-sentence answer to an investor who asks: <em>&ldquo;You spent 15 years saying you&rsquo;d never do this.&rdquo;</em>
+4. How do you stay disciplined if Paramount keeps raising?</p>
+<p>Draw from: §2, §4 (generational asset, content library, HBO brand, theatrical), §5 (&lsquo;builders, not buyers&rsquo; credibility cost).
+Be ready to defend: <strong>Netflix&rsquo;s M&amp;A credibility going forward.</strong></p>
+<h3 id="7b-whats-the-right-price-and-how-do-you-pay-value-financing">7B · &ldquo;What&rsquo;s the right price — and how do you pay?&rdquo;  <em>(Value &amp; financing)</em></h3>
+<p>You own the consideration math.</p>
+<p>Deliberate:
+1. Why $23.25 cash + $4.50 NFLX stock? Why not all-cash, given your $9B cash + $9.5B FCF?
+2. At a $3.25/share headline gap vs. Paramount, what <em>certainty discount</em> does WBD owe you? (i.e., how many dollars per share should they knock off Paramount&rsquo;s $31 to reflect its higher risk of not closing?)
+3. What triggers a raise? Where is your hard ceiling, and why?
+4. How does the Netflix stock component&rsquo;s volatility help or hurt your offer?</p>
+<p>Draw from: §3, §4 (per-subscriber economics), §5 (walk-away calculus), §6.
+Be ready to defend: <strong>your $33/share red line.</strong></p>
+<h3 id="7c-can-this-deal-actually-close-in-18-months-regulatory-political-risk">7C · &ldquo;Can this deal actually close in 18 months?&rdquo;  <em>(Regulatory &amp; political risk)</em></h3>
+<p>You own deal certainty.</p>
+<p>Deliberate:
+1. DOJ&rsquo;s likely antitrust theory on Netflix + HBO Max + WB library. Which precedent — Disney–Fox, AT&amp;T–TW — is your story?
+2. Your structure needs WBD to separate Global Networks first (Q3 2026). Does that add certainty or delay?
+3. What remedies would you voluntarily offer to accelerate clearance?
+4. How much is &ldquo;no foreign-ownership issues&rdquo; worth to WBD shareholders, in dollars per share?</p>
+<p>Draw from: §4 (no antitrust overlap), §5 (regulatory asymmetry), §9C (cross-exam).
+Be ready to defend: <strong>that your deal closes faster and cleaner than Paramount&rsquo;s.</strong></p>
+<h3 id="7d-can-the-combined-company-actually-work-content-synergy-integration">7D · &ldquo;Can the combined company actually work?&rdquo;  <em>(Content, synergy, integration)</em></h3>
+<p>You own the integration plan.</p>
+<p>Deliberate:
+1. HBO — a writer-driven premium brand — inside Netflix&rsquo;s data-driven culture. What do you preserve? What do you change?
+2. Netflix has never run a 30+ film/year theatrical slate. Do you keep WB&rsquo;s release cadence?
+3. DC Studios — continue James Gunn&rsquo;s plan, restart, or fold into Netflix originals?
+4. HBO Max as a standalone brand/service post-close: keep, sunset, or merge with Netflix?</p>
+<p>Draw from: §4 (content library, HBO brand, theatrical), §2.
+Be ready to defend: <strong>a specific 12-month integration plan for HBO.</strong></p>
+<h3 id="7e-when-do-you-walk-walk-away-stand-alone">7E · &ldquo;When do you walk?&rdquo;  <em>(Walk-away / stand-alone)</em></h3>
+<p>You own the walk math.</p>
+<p>Deliberate:
+1. At what Paramount price do you pocket the $2.8B breakup fee?
+2. How do you frame walking to your own shareholders? To talent?
+3. If you walk, what&rsquo;s the signal to the broader M&amp;A market about Netflix&rsquo;s appetite?
+4. Walk scenario: where does the ~$20B 2026 content budget go instead?</p>
+<p>Draw from: §5 (walk-away calculus), §6 (red lines).
+Be ready to defend: <strong>that walking away is not a defeat.</strong></p>
+<hr>
+<h2 id="8-how-the-class-ends-closing-argument-vote">8. How the class ends — closing argument + vote</h2>
+<p>After all five topics have been presented and debated, Netflix and Paramount get one last shot at the WBD camp before they vote.</p>
+<p><strong>Your camp&rsquo;s role:</strong>
+1. <strong>Designate ONE closing-argument speaker</strong> before the class ends. This can be a volunteer from any Netflix group, or a person your camp elects by quick hand-vote while the open-floor debate wraps up.
+2. <strong>The closing argument is ONE sentence.</strong> No slides, no list, no &ldquo;I have three points.&rdquo; One sentence that gives a WBD voter a reason to pick Netflix — not to pick Paramount. Write it during the debate; have it ready.
+3. <strong>Netflix speaks first</strong>, then Paramount, then WBD huddles briefly and votes by individual ballot.
+4. <strong>You do not vote.</strong> Your camp&rsquo;s influence ends with the closing argument. Make it count.</p>
+<p><strong>What a good closing argument does:</strong> it does <em>not</em> summarize your offer (the WBD camp already knows the numbers). It gives the WBD camp the <em>one</em> reason that should tip their decision — usually a phrase that reframes the choice. Examples of the pattern:
+- <em>&ldquo;Vote for certainty — our deal closes in 12 months without a single foreign-government approval.&rdquo;</em>
+- <em>&ldquo;Paramount is paying you $3 more today for $30 more in regulatory risk and Hollywood opposition.&rdquo;</em></p>
+<h2 id="9-cross-examination-by-topic">9. Cross-examination — by topic</h2>
+<p>When your topic is called, the other camps will press you. Prepare your defense in advance. Questions are grouped by topic so you can focus only on the one your group picked.</p>
+<h3 id="9a-why-this-deal-why-now">9A · Why this deal, why now?</h3>
+<ul>
+<li><em>You said for 15 years you would never do this. What changed in six weeks?</em></li>
+<li><em>If HBO content is so valuable, why did you spend a decade making Netflix originals instead?</em></li>
+</ul>
+<h3 id="9b-whats-the-right-price">9B · What&rsquo;s the right price?</h3>
+<ul>
+<li><em>The Paramount offer is $3.25/share more in pure cash. Why would any rational WBD shareholder take your stock-and-cash mix instead?</em></li>
+<li><em>At what Paramount price do you actually walk?</em></li>
+</ul>
+<h3 id="9c-can-this-deal-actually-close">9C · Can this deal actually close?</h3>
+<ul>
+<li><em>Your offer is contingent on WBD separating Global Networks first. Paramount takes the whole company as-is. Doesn&rsquo;t that make Paramount&rsquo;s path simpler?</em></li>
+<li><em>How do you answer the DOJ concern that Netflix + HBO creates the dominant English-language streaming library in the world?</em></li>
+</ul>
+<h3 id="9d-can-the-combined-company-actually-work">9D · Can the combined company actually work?</h3>
+<ul>
+<li><em>What specific content or distribution benefits do you get that Paramount cannot?</em></li>
+<li><em>How do you integrate HBO — a premium, writer-driven brand — into Netflix&rsquo;s data-driven culture without breaking it?</em></li>
+</ul>
+<h3 id="9e-when-do-you-walk">9E · When do you walk?</h3>
+<ul>
+<li><em>If you walk with $2.8B, aren&rsquo;t you admitting Netflix can&rsquo;t execute at this scale?</em></li>
+<li><em>How do you explain walking away from HBO, DC, and WB Studios to your own shareholders on the next earnings call?</em></li>
+</ul>
+<hr>
+<h2 id="sources">Sources</h2>
+<p>All sources are public. Each footnote lists the reporting, press release, or filing supporting the claim.</p>
+<div class="footnote">
+<hr>
+<ol>
+<li id="fn:1">
+<p>Netflix Investor Relations. Co-CEO structure (Sarandos / Peters). https://ir.netflix.net&#160;<a class="footnote-backref" href="#fnref:1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:2">
+<p>Netflix &ldquo;builders, not buyers&rdquo; historical positioning. Multiple earnings call transcripts 2018–2024. See: https://ir.netflix.net/ir-overview/default.aspx · Deadline, &ldquo;Netflix CEOs Ted Sarandos and Greg Peters Weigh In on Media M&amp;A with WBD in Play,&rdquo; Oct 2025. https://deadline.com/2025/10/netflix-ceos-ted-sarandos-greg-peters-weigh-in-on-media-ma-with-wbd-in-play-1236593508/&#160;<a class="footnote-backref" href="#fnref:2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:3">
+<p>Netflix press release, &ldquo;Netflix to Acquire Warner Bros. Following Discovery Global Separation,&rdquo; Dec 5, 2025. https://about.netflix.com/en/news/netflix-to-acquire-warner-bros · Variety, &ldquo;Netflix to Acquire Warner Bros. in $82.7 Billion Deal,&rdquo; Dec 5, 2025. https://variety.com/2025/tv/news/netflix-to-acquire-warner-bros-82-7-billion-deal-1236601034/ · CNBC, &ldquo;Netflix Warner Bros. Discovery deal,&rdquo; Dec 5, 2025. https://www.cnbc.com/2025/12/05/neflix-warner-bros-discovery-deal.html · CNN, &ldquo;Netflix deal Warner Bros.,&rdquo; Dec 5, 2025. https://www.cnn.com/2025/12/05/media/netflix-deal-warner-bros&#160;<a class="footnote-backref" href="#fnref:3" title="Jump back to footnote 3 in the text">&#8617;</a><a class="footnote-backref" href="#fnref2:3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:4">
+<p>Netflix press release, &ldquo;Netflix to Acquire Warner Bros. Following Discovery Global Separation,&rdquo; Dec 5, 2025. https://about.netflix.com/en/news/netflix-to-acquire-warner-bros · Variety, &ldquo;Netflix to Acquire Warner Bros. in $82.7 Billion Deal,&rdquo; Dec 5, 2025. https://variety.com/2025/tv/news/netflix-to-acquire-warner-bros-82-7-billion-deal-1236601034/&#160;<a class="footnote-backref" href="#fnref:4" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:5">
+<p>WBD 8-K filing, Dec 5, 2025 (merger agreement with Netflix). https://ir.wbd.com · Hollywood Reporter, &ldquo;Netflix CEOs Outline Warner Bros. Deal,&rdquo; Dec 2025. https://www.hollywoodreporter.com/business/business-news/netflix-ceos-outline-warner-bros-deal-hollywood-concerns-1236443159/&#160;<a class="footnote-backref" href="#fnref:5" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:6">
+<p>WBD press release, &ldquo;Warner Bros. Discovery Board of Directors Unanimously Recommends Shareholders Reject Paramount Tender Offer,&rdquo; Dec 17, 2025. https://ir.wbd.com/news-and-events/financial-news/financial-news-details/2025/Warner-Bros&ndash;Discovery-Board-of-Directors-Unanimously-Recommends-Shareholders-Reject-Paramount-Tender-Offer/default.aspx · CNBC, &ldquo;WBD board Paramount Skydance reject value,&rdquo; Dec 17, 2025. https://www.cnbc.com/2025/12/17/wbd-board-paramount-skydance-reject-value.html&#160;<a class="footnote-backref" href="#fnref:6" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:7">
+<p>Axios, &ldquo;Paramount Warner Bros. Discovery,&rdquo; Feb 24, 2026. https://www.axios.com/2026/02/24/paramount-warner-bros-discovery&#160;<a class="footnote-backref" href="#fnref:7" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:8">
+<p>Axios, &ldquo;Paramount Warner Bros. Discovery,&rdquo; Feb 24, 2026. https://www.axios.com/2026/02/24/paramount-warner-bros-discovery · Variety, &ldquo;Paramount Skydance Larry Ellison Irrevocable Personal Guarantee Warner Bros. Discovery,&rdquo; Dec 2025. https://variety.com/2025/tv/news/paramount-skydance-larry-ellison-irrevocable-personal-guarantee-warner-bros-discovery-1236614728/ · Variety, &ldquo;Netflix Declines Raise Bid Warner Bros. Discovery,&rdquo; Feb 26, 2026. https://variety.com/2026/tv/news/netflix-declines-raise-bid-warner-bros-discovery-1236674149/ · Variety, &ldquo;Paramount Skydance Funding Saudi Arabia Qatar Abu Dhabi Funds,&rdquo; April 2026. https://variety.com/2026/tv/news/paramount-skydance-funding-saudi-arabia-qatar-abu-dhabi-funds-warner-bros-deal-1236709251/ · Deadline, &ldquo;Paramount WBD Merger Foreign Backing Gulf Funds Deal,&rdquo; April 2026. https://deadline.com/2026/04/paramount-wbd-merger-foreign-backing-gulf-funds-deal-1236780058/&#160;<a class="footnote-backref" href="#fnref:8" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:9">
+<p>Variety, &ldquo;Netflix Q4 2025 Financial Earnings Subscribers,&rdquo; Jan 2026. https://variety.com/2026/tv/news/netflix-q4-2025-financial-earnings-subscribers-1236635615/ · Hollywood Reporter, &ldquo;Netflix Q4 2025 Earnings Results Passes 325 Million Subs.&rdquo; https://www.hollywoodreporter.com/tv/tv-news/netflix-q4-2025-earnings-results-passes-325-million-subs-1236478604/&#160;<a class="footnote-backref" href="#fnref:9" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:10">
+<p>WBD press release, &ldquo;Warner Bros. Discovery Reports Fourth Quarter and Full Year 2025 Results.&rdquo; https://www.wbd.com/news/warner-bros-discovery-reports-fourth-quarter-and-full-year-2025-results · Variety, &ldquo;HBO Max Subscribers 132 Million Warner Bros. Discovery Earnings,&rdquo; Feb 2026. https://variety.com/2026/film/news/hbo-max-subscribers-132-million-warner-bros-discovery-earnings-1236673104/&#160;<a class="footnote-backref" href="#fnref:10" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:11">
+<p>WBD press release, &ldquo;Warner Bros. Discovery Sets Shareholder Meeting Date April 23, 2026 to Approve Transaction.&rdquo; https://www.wbd.com/news/warner-bros-discovery-sets-shareholder-meeting-date-april-23-2026-approve-transaction&#160;<a class="footnote-backref" href="#fnref:11" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:12">
+<p>General industry observation; see (CNBC / MoffettNathanson analyst commentary on Paramount and Netflix battle to acquire WBD, Feb 2026. https://www.cnbc.com/video/2026/02/23/moffettnathansons-robert-fishman-on-paramount-and-netflixs-battle-to-acquire-wbd.html) for analyst commentary on content library economics&#160;<a class="footnote-backref" href="#fnref:12" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:13">
+<p>Wikipedia: Acquisition of 21st Century Fox by Disney (Disney–Fox). https://en.wikipedia.org/wiki/Acquisition_of_21st_Century_Fox_by_Disney&#160;<a class="footnote-backref" href="#fnref:13" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:14">
+<p>Deadline, &ldquo;Netflix CEOs Ted Sarandos and Greg Peters Weigh In on Media M&amp;A with WBD in Play,&rdquo; Oct 2025. https://deadline.com/2025/10/netflix-ceos-ted-sarandos-greg-peters-weigh-in-on-media-ma-with-wbd-in-play-1236593508/&#160;<a class="footnote-backref" href="#fnref:14" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:15">
+<p>Wikipedia: Acquisition of Time Warner by AT&amp;T. https://en.wikipedia.org/wiki/Acquisition_of_Time_Warner_by_AT%26T&#160;<a class="footnote-backref" href="#fnref:15" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:16">
+<p>Variety, &ldquo;Netflix Warner Bros. Deal 2.8 Billion in Our Pocket CFO Says,&rdquo; March 2026. https://variety.com/2026/tv/news/netflix-warner-bros-deal-2-8-billion-in-our-pocket-cfo-says-1236679712/&#160;<a class="footnote-backref" href="#fnref:16" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:17">
+<p>Variety, &ldquo;Senators Demand FCC Foreign Investment Review Paramount Warner Bros. Deal,&rdquo; April 2026. https://variety.com/2026/tv/news/senators-demand-fcc-foreign-investment-review-paramount-warner-bros-deal-1236696679/ · NBC News, &ldquo;Warner Bros. Discovery Paramount Democratic Lawmakers.&rdquo; https://www.nbcnews.com/business/media/warner-bros-discovery-paramount-democratic-lawmakers-rcna260947&#160;<a class="footnote-backref" href="#fnref:17" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</body>
+</html>

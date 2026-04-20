@@ -1,0 +1,562 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WARNER BROS. DISCOVERY CAMP — Paramount / WBD / Netflix Case</title>
+<style>
+
+:root {
+  --ink: #1a1a1a;
+  --muted: #555;
+  --rule: #e0e0e0;
+  --accent: #0A5FFF;
+  --bg-soft: #fafafa;
+}
+* { box-sizing: border-box; }
+html { font-size: 16px; }
+body {
+  font-family: "Georgia", "Cambria", "Times New Roman", serif;
+  color: var(--ink);
+  line-height: 1.55;
+  max-width: 7.5in;
+  margin: 0.6in auto 0.6in;
+  padding: 0 0.25in;
+  background: #fff;
+  -webkit-font-smoothing: antialiased;
+}
+.cover {
+  border-left: 6px solid var(--accent);
+  padding: 0.6rem 1.1rem 0.9rem;
+  margin: 0 0 1.5rem;
+  background: var(--bg-soft);
+}
+.cover .eyebrow {
+  font-family: "Helvetica Neue", "Arial", sans-serif;
+  font-size: 0.78rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent);
+  font-weight: 700;
+  margin-bottom: 0.2rem;
+}
+.cover .instructor {
+  font-family: "Helvetica Neue", "Arial", sans-serif;
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  color: var(--muted);
+  margin-bottom: 0.45rem;
+}
+.cover h1 {
+  font-family: "Helvetica Neue", "Arial", sans-serif;
+  color: var(--accent);
+  font-size: 1.8rem;
+  font-weight: 800;
+  line-height: 1.1;
+  margin: 0 0 0.3rem;
+  letter-spacing: -0.01em;
+}
+.cover .subtitle {
+  font-size: 0.95rem;
+  color: var(--muted);
+  font-style: italic;
+  margin: 0;
+}
+h1, h2, h3, h4 {
+  font-family: "Helvetica Neue", "Arial", sans-serif;
+  color: var(--ink);
+  line-height: 1.25;
+}
+h1 { font-size: 1.55rem; margin-top: 2rem; border-bottom: 2px solid var(--accent); padding-bottom: 0.3rem; }
+h2 { font-size: 1.25rem; margin-top: 1.8rem; color: var(--accent); }
+h3 { font-size: 1.05rem; margin-top: 1.3rem; }
+h4 { font-size: 0.95rem; margin-top: 1rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); }
+p, li { font-size: 0.98rem; }
+p { margin: 0.5rem 0 0.9rem; }
+ul, ol { margin: 0.4rem 0 0.9rem 1.3rem; padding: 0; }
+li { margin-bottom: 0.3rem; }
+strong { color: #000; }
+em { color: #333; }
+hr {
+  border: none;
+  height: 1px;
+  background: var(--rule);
+  margin: 1.5rem 0;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0.8rem 0 1.2rem;
+  font-size: 0.92rem;
+}
+th, td {
+  border: 1px solid var(--rule);
+  padding: 0.45rem 0.6rem;
+  vertical-align: top;
+  text-align: left;
+}
+th {
+  background: var(--bg-soft);
+  font-family: "Helvetica Neue", "Arial", sans-serif;
+  font-weight: 600;
+  font-size: 0.85rem;
+  letter-spacing: 0.02em;
+}
+blockquote {
+  border-left: 3px solid var(--accent);
+  margin: 1rem 0;
+  padding: 0.2rem 0 0.2rem 0.9rem;
+  color: var(--muted);
+  font-style: italic;
+}
+code {
+  font-family: "Consolas", "Menlo", monospace;
+  font-size: 0.88em;
+  background: var(--bg-soft);
+  padding: 0.08em 0.3em;
+  border-radius: 3px;
+}
+/* Footnotes */
+.footnote {
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+sup a {
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 600;
+}
+.footnote, .footnotes {
+  margin-top: 2rem;
+  padding-top: 0.8rem;
+  border-top: 2px solid var(--rule);
+  font-size: 5px;
+  line-height: 1.15;
+  color: var(--muted);
+  word-break: break-word;
+}
+.footnote hr, .footnotes hr { display: none; }
+.footnote ol, .footnotes ol { margin-left: 1.1rem; padding-left: 0.3rem; }
+.footnote li, .footnotes li { margin-bottom: 0.3rem; }
+.footnote p, .footnotes p { margin: 0.15rem 0; font-size: inherit; }
+.footnote-ref, .footnote-backref { text-decoration: none; font-size: 0.85em; }
+/* Checkbox-like bullet for voting options */
+li:has(> strong:first-child) { list-style-type: none; }
+/* Print */
+@page {
+  size: Letter;
+  margin: 0.55in 0.6in;
+}
+@media print {
+  body { margin: 0; max-width: none; padding: 0; }
+  .cover { page-break-inside: avoid; }
+  h1, h2, h3 { page-break-after: avoid; }
+  table, blockquote { page-break-inside: avoid; }
+  tr { page-break-inside: avoid; }
+  a { color: inherit; text-decoration: none; }
+}
+.badge {
+  display: inline-block;
+  background: var(--accent);
+  color: #fff;
+  font-family: "Helvetica Neue", sans-serif;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  padding: 0.1rem 0.5rem;
+  border-radius: 2px;
+  vertical-align: middle;
+}
+
+</style>
+</head>
+<body>
+<div class="cover">
+  <div class="eyebrow">FNCE2510 &middot; The Finance of Buyouts and Acquisitions</div>
+  <div class="instructor">Prof. Lu Liu &middot; Live Case Study</div>
+  <h1>WARNER BROS. DISCOVERY CAMP</h1>
+  <p class="subtitle">Confidential briefing — M&A live case study</p>
+</div>
+<p><em>Confidential. For use in Buyouts &amp; Acquisitions live case study. All facts public; sources in footnotes. Case frozen at February 21, 2026.</em></p>
+<p><strong>You are the decider.</strong> At the end of class, your camp votes.</p>
+<hr>
+<h2 id="1-who-you-are">1. Who you are</h2>
+<p>You are representing the <strong>Warner Bros. Discovery, Inc. Board of Directors</strong>, the fiduciary decision-makers for one of Hollywood&rsquo;s oldest studios.</p>
+<ul>
+<li><strong>CEO:</strong> David Zaslav<sup id="fnref:1"><a class="footnote-ref" href="#fn:1">1</a></sup></li>
+<li><strong>CFO:</strong> Gunnar Wiedenfels (designated CEO of the future &ldquo;Global Networks&rdquo; spin)</li>
+<li><strong>Chair of the Board:</strong> Samuel A. Di Piazza, Jr.</li>
+<li><strong>Listing:</strong> NASDAQ: WBD</li>
+<li><strong>Headquarters:</strong> New York, NY</li>
+<li><strong>Formed:</strong> April 8, 2022, via the Reverse Morris Trust spin of AT&amp;T&rsquo;s WarnerMedia assets merged with Discovery, Inc.<sup id="fnref:2"><a class="footnote-ref" href="#fn:2">2</a></sup></li>
+</ul>
+<p>You are at the center of the largest media bidding war since AT&amp;T–Time Warner.</p>
+<hr>
+<h2 id="2-your-strategic-situation-as-of-february-21-2026">2. Your strategic situation as of February 21, 2026</h2>
+<p>You are in the middle of executing a <strong>two-part strategy</strong> that now has two unsolicited complications:</p>
+<h3 id="part-a-the-split-announced-june-9-202511">Part A — The split (announced June 9, 2025)<sup id="fnref:28"><a class="footnote-ref" href="#fn:28">11</a></sup></h3>
+<ul>
+<li>You told shareholders you would separate into two tax-free publicly traded companies by mid-2026:</li>
+<li><strong>&ldquo;Streaming &amp; Studios&rdquo;</strong> under Zaslav: Warner Bros. TV, WB Motion Picture Group, DC Studios, HBO, HBO Max, Warner Bros. Games, Burbank/Leavesden facilities, TNT Sports International</li>
+<li><strong>&ldquo;Global Networks&rdquo;</strong> under Wiedenfels: CNN, TNT Sports U.S., Discovery, European free-to-air, Discovery+, Bleacher Report</li>
+<li><strong>Debt allocation:</strong> Global Networks was planned to carry ~$30B of consolidated $35.5–37B debt, targeting 2.5–3.0x EBITDA leverage.<sup id="fnref:29"><a class="footnote-ref" href="#fn:29">12</a></sup></li>
+<li>Rationale: unlock value trapped by linear cable decline; let each entity pursue its own strategy.</li>
+</ul>
+<h3 id="part-b-the-bidding-war-triggered-september-2025">Part B — The bidding war (triggered September 2025)</h3>
+<ul>
+<li><strong>Sep 2025:</strong> David Ellison (Paramount Skydance CEO, son of Oracle co-founder Larry Ellison) visited Zaslav at his home with an initial ~$19/share cash-and-stock proposal.<sup id="fnref:30"><a class="footnote-ref" href="#fn:30">13</a></sup></li>
+<li><strong>Nov 20, 2025:</strong> First-round bids in a formal auction from Paramount Skydance, Netflix, and Comcast.<sup id="fnref:31"><a class="footnote-ref" href="#fn:31">14</a></sup></li>
+<li><strong>Dec 4–5, 2025:</strong> You signed a merger agreement with Netflix: <strong>$23.25 cash + $4.50 NFLX stock per share</strong>, $82.7B EV, structured to acquire Streaming &amp; Studios only <em>after</em> you separate Global Networks in Q3 2026.<sup id="fnref:3"><a class="footnote-ref" href="#fn:3">3</a></sup></li>
+<li><strong>Dec 8, 2025:</strong> Paramount Skydance launched a hostile all-cash tender offer at $30/share.</li>
+<li><strong>Dec 17, 2025:</strong> Your board unanimously rejected Paramount&rsquo;s tender as not a <strong>&ldquo;Superior Proposal&rdquo;</strong> — the contractual escape clause in your Netflix merger agreement that lets you terminate and switch acquirers if an unsolicited offer is both materially better for shareholders <em>and</em> reasonably likely to close. The board cited absence of an unconditional Ellison family backstop and inferior value on a risk-adjusted basis.<sup id="fnref:6"><a class="footnote-ref" href="#fn:6">4</a></sup></li>
+<li><strong>Feb 17, 2026:</strong> Under pressure from shareholders, you granted Netflix a contractual waiver to engage with Paramount.<sup id="fnref:7"><a class="footnote-ref" href="#fn:7">5</a></sup></li>
+<li><strong>Feb 19–20, 2026:</strong> Paramount raised to <strong>$31.00/share all-cash</strong>, with a <strong>$40.4B Larry Ellison personal guarantee</strong>, $24B in committed sovereign wealth financing (Saudi PIF ~$10B, Qatar, Abu Dhabi), and a reinstated Tencent commitment.<sup id="fnref:8"><a class="footnote-ref" href="#fn:8">6</a></sup></li>
+</ul>
+<p><strong>The decision today:</strong> Does the board declare Paramount&rsquo;s revised offer a &ldquo;Superior Proposal&rdquo;? If yes, Netflix has a match period. If Netflix does not match or waives, you accept Paramount. If you reject, you stay with Netflix. Or — in theory — you reject both and proceed with the stand-alone split.</p>
+<hr>
+<h2 id="3-key-financials-public">3. Key financials (public)</h2>
+<h3 id="wbd-fy-2025-q4-20258">WBD (FY 2025 / Q4 2025)<sup id="fnref:20"><a class="footnote-ref" href="#fn:20">8</a></sup></h3>
+<table>
+<thead>
+<tr>
+<th>Metric</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Q4 2025 revenue</td>
+<td>$9.5B</td>
+</tr>
+<tr>
+<td>Q4 2025 net loss</td>
+<td>$252M ($0.10/share)</td>
+</tr>
+<tr>
+<td>HBO Max subscribers (end Q4)</td>
+<td>131.6M (+3.6M QoQ)</td>
+</tr>
+<tr>
+<td>Guidance (end 2026)</td>
+<td>&gt;150M subs</td>
+</tr>
+<tr>
+<td>Total notes/debentures outstanding</td>
+<td>~$35.5–37B</td>
+</tr>
+<tr>
+<td>Unaffected share price (pre-bids)</td>
+<td>$12.54</td>
+</tr>
+<tr>
+<td>Shares outstanding</td>
+<td>~2.48B</td>
+</tr>
+</tbody>
+</table>
+<h3 id="the-two-offers-on-your-table">The two offers on your table</h3>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Netflix (signed Dec 5, 2025)</th>
+<th>Paramount Skydance (revised Feb 2026)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Consideration</td>
+<td>$23.25 cash + $4.50 NFLX stock</td>
+<td>$31.00 all-cash</td>
+</tr>
+<tr>
+<td>Per-share value at signing</td>
+<td>~$27.75</td>
+<td>$31.00</td>
+</tr>
+<tr>
+<td>Premium to $12.54 unaffected</td>
+<td>~121%</td>
+<td>147%</td>
+</tr>
+<tr>
+<td>Enterprise value</td>
+<td>$82.7B</td>
+<td>$110.9B</td>
+</tr>
+<tr>
+<td>What&rsquo;s being bought</td>
+<td>Streaming &amp; Studios only, after separation of Global Networks</td>
+<td>Entire company</td>
+</tr>
+<tr>
+<td>Termination fee you owe</td>
+<td>$2.8B if you walk</td>
+<td>N/A (already paid if you accept)</td>
+</tr>
+<tr>
+<td>Closing timeline</td>
+<td>12–18 months from signing; Global Networks separates Q3 2026 first</td>
+<td>Targeted Q3 2026</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h2 id="4-your-fiduciary-duty-and-the-superior-proposal-test">4. Your fiduciary duty and the &ldquo;Superior Proposal&rdquo; test</h2>
+<p>Under Delaware law (WBD is a Delaware corporation) and the express terms of your Dec 5 agreement with Netflix, your board must evaluate whether an unsolicited offer constitutes a <strong>&ldquo;Superior Proposal.&rdquo;</strong> That test typically asks:</p>
+<ol>
+<li><strong>Financial terms</strong> — is the offer materially more favorable to shareholders on value?</li>
+<li><strong>Deal certainty</strong> — is the offer reasonably likely to close, given financing, regulatory, and other conditions?</li>
+<li><strong>Timing</strong> — is the closing timeline competitive?</li>
+<li><strong>Form of consideration</strong> — cash vs. stock, and the acquirer&rsquo;s stock price risk.</li>
+<li><strong>Conditions and break-up protections</strong> — what&rsquo;s in the event-of-failure column?</li>
+</ol>
+<p>Your in-house and outside counsel have flagged three concerns about Paramount&rsquo;s revised offer you must weigh:</p>
+<ul>
+<li><strong>Foreign ownership.</strong> ~$24B of the $110.9B is sovereign wealth from Saudi Arabia, Qatar, and Abu Dhabi, plus Tencent (Chinese).<sup id="fnref:26"><a class="footnote-ref" href="#fn:26">9</a></sup> Senate Democrats have demanded an FCC foreign-investment review.<sup id="fnref:27"><a class="footnote-ref" href="#fn:27">10</a></sup> The FCC Chair (Brendan Carr) has publicly called the Paramount deal &ldquo;cleaner&rdquo; than the Netflix structure,<sup id="fnref:32"><a class="footnote-ref" href="#fn:32">15</a></sup> but political risk is not regulatory risk.</li>
+<li><strong>Political risk.</strong> 1,400+ Hollywood figures signed an open letter on April 14, 2026, opposing the merger.<sup id="fnref:33"><a class="footnote-ref" href="#fn:33">16</a></sup> The National Association of Theatre Owners has also pledged to fight.<sup id="fnref:34"><a class="footnote-ref" href="#fn:34">17</a></sup> These are not regulatory blockers, but they affect post-close execution and talent.</li>
+<li><strong>Antitrust.</strong> Acting DOJ AAG for Antitrust Omeed Assefi has said the deal will &ldquo;absolutely not&rdquo; be on a fast-track for approval. UK CMA may also investigate.<sup id="fnref:35"><a class="footnote-ref" href="#fn:35">18</a></sup></li>
+</ul>
+<p>Against these, Paramount&rsquo;s offer has concrete deal-certainty strengths:
+- <strong>Larry Ellison&rsquo;s $40.4B irrevocable personal guarantee</strong> — this is extraordinary and does most of the work of Dec 17&rsquo;s rejection.<sup id="fnref:13"><a class="footnote-ref" href="#fn:13">7</a></sup>
+- <strong>All-cash</strong> — no acquirer-stock-price risk for your shareholders.</p>
+<hr>
+<h2 id="5-the-three-options-you-are-voting-on">5. The three options you are voting on</h2>
+<h3 id="option-1-accept-the-netflix-merger-agreement-as-signed">Option 1 — Accept the Netflix merger agreement as signed</h3>
+<ul>
+<li><strong>Pro:</strong> Cleaner regulatory path (no foreign ownership), strong strategic fit for Streaming &amp; Studios, Netflix is best-in-class at streaming execution.</li>
+<li><strong>Pro:</strong> Proceeding with the Global Networks separation as planned preserves your stated strategy.</li>
+<li><strong>Con:</strong> ~$3.25/share less headline value vs. Paramount.</li>
+<li><strong>Con:</strong> Netflix stock component introduces volatility; $4.50/share is a 2026 estimate that floats.</li>
+<li><strong>Con:</strong> &ldquo;Stub&rdquo; Global Networks post-separation remains a distressed linear-cable bet for the public market.</li>
+</ul>
+<h3 id="option-2-declare-paramounts-31-offer-a-superior-proposal">Option 2 — Declare Paramount&rsquo;s $31 offer a &ldquo;Superior Proposal&rdquo;</h3>
+<ul>
+<li><strong>Pro:</strong> 147% cash premium. All cash. Ellison personal guarantee.</li>
+<li><strong>Pro:</strong> One transaction, no split required. Faster executed from shareholder perspective.</li>
+<li><strong>Pro:</strong> FCC Chair Carr signals minimal FCC friction.</li>
+<li><strong>Con:</strong> Foreign ownership concentration; Senate Democrat scrutiny; possible UK CMA review.</li>
+<li><strong>Con:</strong> 1,400+ Hollywood industry opposition could hurt talent retention and output quality post-close.</li>
+<li><strong>Con:</strong> Paramount Skydance has higher leverage and weaker operating margins than Netflix.</li>
+<li><strong>Con:</strong> You owe Netflix a $2.8B termination fee (Paramount pays this in practice).</li>
+</ul>
+<h3 id="option-3-reject-both-proceed-with-stand-alone-split">Option 3 — Reject both, proceed with stand-alone split</h3>
+<ul>
+<li><strong>Pro:</strong> Preserves optionality; you can accept a later offer post-split at a potentially higher value.</li>
+<li><strong>Pro:</strong> Avoids foreign-ownership and &ldquo;builder-buyer&rdquo; credibility risks.</li>
+<li><strong>Con:</strong> You leave a 147% cash premium on the table today. Activist shareholders will revolt.</li>
+<li><strong>Con:</strong> Fiduciary duty may not permit it — Delaware&rsquo;s <em>Revlon</em> duties require you to maximize present value once the company is &ldquo;in play&rdquo; (i.e., once a sale process has started).<sup id="fnref:37"><a class="footnote-ref" href="#fn:37">20</a></sup></li>
+</ul>
+<hr>
+<h2 id="6-voting-criteria-what-your-camp-must-decide">6. Voting criteria (what your camp must decide)</h2>
+<p>When you vote, ground your choice in:</p>
+<ol>
+<li><strong>What is your shareholder really getting?</strong> Run the <strong>risk-adjusted NPV</strong> — i.e., discount each offer&rsquo;s headline value by the probability it actually closes, then subtract friction costs: (offer price) × (probability of closing) – (friction costs).</li>
+<li><strong>What is the right time horizon?</strong> A 12-month cash premium vs. a 5-year strategic outcome.</li>
+<li><strong>What signal does your decision send to the market and future bidders?</strong> Boards that walk from a superior cash offer invite litigation and activism.</li>
+<li><strong>What is the stakeholder cost?</strong> Not a legal obligation, but a real one: jobs, creative output, local communities, and long-term brand value.</li>
+</ol>
+<hr>
+<h2 id="7-topic-prep-your-groups-deliberation-guide">7. Topic Prep — your group&rsquo;s deliberation guide</h2>
+<p>Your group picks <strong>ONE</strong> of the five topics below. Coordinate within the WBD camp so every topic is covered by at least one group. For your chosen topic, prepare two things:</p>
+<ol>
+<li><strong>A 2-minute statement</strong> — how WBD&rsquo;s board weighs the tension on this topic. You are the decider, so your lens is always fiduciary (Revlon duty). You respond 3rd in every round.</li>
+<li><strong>Your defense</strong> — how you handle the cross-examination questions the other camps will press you with. See <strong>§9</strong>, which is organized topic-by-topic.</li>
+</ol>
+<p>Each topic below is framed from WBD&rsquo;s POV. Use the deliberation prompts to build your statement; use §9 to rehearse your defense.</p>
+<h3 id="running-order-you-always-respond-last">Running order — you always respond last</h3>
+<p>WBD <strong>responds</strong> on every topic (3rd speaker, after both suitors present). Your job is not to rebut — it is to <em>weigh</em> both arguments against the Superior Proposal test and the Revlon duty, and to respond as a fiduciary. You can anchor every response in §4 (Superior Proposal test) and §5 (the three options).</p>
+<table>
+<thead>
+<tr>
+<th>Topic</th>
+<th>Tension you resolve</th>
+<th>Your framing</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A · Why this deal?</td>
+<td>Netflix incumbent (signed Dec 5) vs. Paramount higher-value challenger</td>
+<td>Superior Proposal test — is the revised offer materially more favorable on <em>total</em> terms, not just price?</td>
+</tr>
+<tr>
+<td>B · Right price?</td>
+<td>$31 all-cash (Paramount) vs. $27.75 blended (Netflix)</td>
+<td>Risk-adjusted NPV (headline × probability of close) + certainty discount (dollars/share you&rsquo;d knock off Paramount for closing risk)</td>
+</tr>
+<tr>
+<td>C · Can it close?</td>
+<td>Clean path (Netflix) vs. FCC-friendly but foreign-ownership-heavy (Paramount)</td>
+<td>Deal certainty and timing; what remedies you can tolerate</td>
+</tr>
+<tr>
+<td>D · Integration?</td>
+<td>Selective acquisition (Netflix takes Streaming &amp; Studios only) vs. full-company (Paramount)</td>
+<td>Stakeholder preservation + cultural fit + day-2 execution credibility</td>
+</tr>
+<tr>
+<td>E · When to walk?</td>
+<td>Accept Netflix (Option 1) / Accept Paramount (Option 2) / Reject both (Option 3)</td>
+<td>Revlon duty once the company is &ldquo;in play&rdquo;</td>
+</tr>
+</tbody>
+</table>
+<h3 id="7a-why-this-deal-why-now-strategic-rationale">7A · &ldquo;Why this deal, why now?&rdquo;  <em>(Strategic rationale)</em></h3>
+<p>You frame the fiduciary choice between selling now and executing the June 2025 split plan (the announcement to separate WBD into &ldquo;Streaming &amp; Studios&rdquo; and &ldquo;Global Networks&rdquo; — see §2 Part A).</p>
+<p>Deliberate:
+1. Was the June 2025 split plan (Streaming &amp; Studios + Global Networks) ever meant to be the end state — or an interim step to a sale?
+2. On Dec 17, 2025 the board unanimously rejected Paramount at $30. Today it&rsquo;s $31 all-cash plus Larry Ellison&rsquo;s $40.4B personal guarantee. Is that enough to change the answer?
+3. What is the strongest argument for <em>not</em> selling at all (Option 3)?
+4. What signal does your decision send to future boards facing activist pressure?</p>
+<p>Draw from: §2 Part A (split), §4 (Superior Proposal test), §5 Option 3.
+Be ready to defend: <strong>why the board&rsquo;s answer today differs from Dec 17 — or doesn&rsquo;t.</strong></p>
+<h3 id="7b-whats-the-right-price-value-financing">7B · &ldquo;What&rsquo;s the right price?&rdquo;  <em>(Value &amp; financing)</em></h3>
+<p>You run the risk-adjusted NPV.</p>
+<p>Deliberate:
+1. Build the math: $27.75 blended × P(Netflix closes) vs. $31 cash × P(Paramount closes). What probabilities, and why?
+2. What dollar value do you assign to &ldquo;deal certainty&rdquo; — i.e., how many dollars per share would you knock off Paramount&rsquo;s $31 to account for its higher closing risk?
+3. Netflix&rsquo;s $4.50/share stock component will float between signing and close. How do you model that risk — and disclose it to shareholders?
+4. What is the activist-shareholder math if you reject the higher headline cash offer?</p>
+<p>Draw from: §3, §4 (Superior Proposal test), §5 Options 1 &amp; 2.
+Be ready to defend: <strong>a specific risk-adjusted price per offer.</strong></p>
+<h3 id="7c-can-this-deal-actually-close-regulatory-political-risk">7C · &ldquo;Can this deal actually close?&rdquo;  <em>(Regulatory &amp; political risk)</em></h3>
+<p>You weigh regulatory and political friction.</p>
+<p>Deliberate:
+1. FCC Chair Carr calls Paramount &ldquo;cleaner.&rdquo; DOJ Acting AAG Assefi says &ldquo;absolutely not&rdquo; fast-track. Whose view prices into your decision?
+2. $24B sovereign wealth backing (Saudi PIF ~$10B, Qatar, Abu Dhabi) + Tencent — real risk or political noise?
+3. Senate Dems demanding foreign-investment review: does this affect timing, or outcome, or both?
+4. 1,400+ Hollywood figures signed an opposition letter on April 14. Does creative opposition matter to a board&rsquo;s fiduciary decision?</p>
+<p>Draw from: §4 (Superior Proposal concerns), §5 Option 2 cons.
+Be ready to defend: <strong>whether Paramount can actually close within 12–18 months.</strong></p>
+<h3 id="7d-can-the-combined-company-actually-work-and-what-do-stakeholders-get-content-synergy-integration-stakeholder-impact">7D · &ldquo;Can the combined company actually work — and what do stakeholders get?&rdquo;  <em>(Content, synergy, integration + stakeholder impact)</em></h3>
+<p>You own the non-shareholder calculus and the day-2 execution comparison.</p>
+<p>Deliberate:
+1. Which acquirer better preserves WBD creative output — Netflix&rsquo;s Streaming &amp; Studios–only absorption or Paramount&rsquo;s full-company integration?
+2. Employees, Burbank/Atlanta/NYC/London footprint, talent retention — which offer is better for stakeholders?
+3. You are legally bound to shareholders under <em>Revlon</em>. How far can a stakeholder argument stretch before it breaches fiduciary duty?
+4. What post-close protections (governance seats, CBAs, output guarantees) would you negotiate <em>before</em> declaring either superior?</p>
+<p>Draw from: §4 (Hollywood opposition), §5 Options 1 and 2.
+Be ready to defend: <strong>the limits of stakeholder consideration in a Delaware sale process.</strong></p>
+<h3 id="7e-when-do-you-walk-ie-reject-both-stand-alone-alternative">7E · &ldquo;When do you walk — i.e., reject both?&rdquo;  <em>(Stand-alone alternative)</em></h3>
+<p>You own Option 3.</p>
+<p>Deliberate:
+1. Once the company is &ldquo;in play,&rdquo; does <em>Revlon</em> legally permit you to reject a superior offer and stay stand-alone?
+2. If you reject today, does another bidder appear? Comcast? A private-equity consortium?
+3. What does WBD stock do Monday if you announce &ldquo;stand-alone&rdquo;?
+4. Activist shareholders will revolt. How do you survive the next proxy season?</p>
+<p>Draw from: §2 Part A (split rationale), §4 (Revlon), §5 Option 3.
+Be ready to defend: <strong>why Option 3 is defensible — not negligence.</strong></p>
+<hr>
+<h2 id="8-how-the-class-ends-the-vote">8. How the class ends — the vote</h2>
+<p>After all five topics have been presented and debated, you — the WBD board — vote.</p>
+<p><strong>The sequence:</strong>
+1. <strong>Netflix delivers a one-sentence closing argument.</strong> Listen for the single reason they want to tip your decision.
+2. <strong>Paramount delivers a one-sentence closing argument.</strong> Same — listen for the single reframe.
+3. <strong>Your camp huddles for ~2 minutes.</strong> Each WBD group states its position in one sentence so the full camp hears its own spectrum before casting ballots.
+4. <strong>Each WBD student votes individually by ballot:</strong>
+   - <span style="display:inline-block;border:1.5px solid #555;width:0.95em;height:0.95em;vertical-align:-2px;margin-right:0.35em;"></span> Accept the Netflix merger agreement as signed
+   - <span style="display:inline-block;border:1.5px solid #555;width:0.95em;height:0.95em;vertical-align:-2px;margin-right:0.35em;"></span> Declare Paramount&rsquo;s $31/share all-cash offer a &ldquo;Superior Proposal&rdquo;
+   - <span style="display:inline-block;border:1.5px solid #555;width:0.95em;height:0.95em;vertical-align:-2px;margin-right:0.35em;"></span> Reject both — proceed with the stand-alone split
+5. <strong>Ballots are counted at the front of the room. Majority wins.</strong></p>
+<p><strong>How to vote responsibly:</strong>
+- Vote your <em>fiduciary</em> conclusion, not your personal preference. Your legal duty is shareholder value under <em>Revlon</em>, not your view of media policy.
+- The two closing arguments are lobbying — they are not new information. Weight them against the full case made during the 5 topics.
+- If you pick Option 3 (stand-alone), be prepared to defend why you are walking away from a 147% cash premium. <em>Revlon</em> puts the burden of explanation on you.</p>
+<h2 id="9-cross-examination-by-topic">9. Cross-examination — by topic</h2>
+<p>When your topic is called, the other camps will press you. Prepare your defense in advance. Questions are grouped by topic so you can focus only on the one your group picked.</p>
+<h3 id="9a-why-this-deal-why-now">9A · Why this deal, why now?</h3>
+<ul>
+<li><em>How do you answer an activist shareholder who says you&rsquo;ve breached fiduciary duty by not simply accepting the higher cash offer?</em></li>
+<li><em>You unanimously rejected Paramount&rsquo;s $30 on Dec 17, 2025. Four weeks later $31 is &ldquo;superior.&rdquo; Was the December rejection wrong?</em></li>
+</ul>
+<h3 id="9b-whats-the-right-price">9B · What&rsquo;s the right price?</h3>
+<ul>
+<li><em>If Paramount is $3.25/share higher in cash, what possible reason could you have to prefer Netflix?</em></li>
+<li><em>What is your risk-adjusted price for deal certainty — five dollars? Two? Zero?</em></li>
+</ul>
+<h3 id="9c-can-this-deal-actually-close">9C · Can this deal actually close?</h3>
+<ul>
+<li><em>How do you weigh the Saudi / Qatari / Abu Dhabi / Tencent financing against the headline premium?</em></li>
+<li><em>If Paramount&rsquo;s deal takes 18 months to close, what does your share price do in the meantime — and how do you explain that to the market?</em></li>
+</ul>
+<h3 id="9d-can-the-combined-company-actually-work">9D · Can the combined company actually work?</h3>
+<ul>
+<li><em>Which acquirer is better at preserving WBD&rsquo;s creative output — the streaming-native Netflix, or the leveraged Paramount?</em></li>
+<li><em>What post-close protections (for employees, creatives, HBO leadership) would you demand before declaring either offer &ldquo;superior&rdquo;?</em></li>
+</ul>
+<h3 id="9e-when-do-you-walk">9E · When do you walk?</h3>
+<ul>
+<li><em>Your stand-alone plan was supposed to be Plan A. Why is Plan A now Plan C?</em></li>
+<li><em>If you vote Option 3 (reject both, stay stand-alone), how do you explain that on the Q2 2026 earnings call when activists show up?</em></li>
+</ul>
+<hr>
+<h2 id="sources">Sources</h2>
+<p>All sources are public. Each footnote lists the reporting, press release, or filing supporting the claim.</p>
+<div class="footnote">
+<hr>
+<ol>
+<li id="fn:1">
+<p>WBD press release, &ldquo;Warner Bros. Discovery Reports Fourth Quarter and Full Year 2025 Results.&rdquo; https://www.wbd.com/news/warner-bros-discovery-reports-fourth-quarter-and-full-year-2025-results · WBD press release, &ldquo;Warner Bros. Discovery Separate Two Leading Media Companies,&rdquo; June 9, 2025. https://www.wbd.com/news/warner-bros-discovery-separate-two-leading-media-companies&#160;<a class="footnote-backref" href="#fnref:1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:2">
+<p>Wikipedia: Warner Bros. Discovery (formation history). https://en.wikipedia.org/wiki/Warner_Bros._Discovery&#160;<a class="footnote-backref" href="#fnref:2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:3">
+<p>Netflix press release, &ldquo;Netflix to Acquire Warner Bros. Following Discovery Global Separation,&rdquo; Dec 5, 2025. https://about.netflix.com/en/news/netflix-to-acquire-warner-bros · Variety, &ldquo;Netflix to Acquire Warner Bros. in $82.7 Billion Deal,&rdquo; Dec 5, 2025. https://variety.com/2025/tv/news/netflix-to-acquire-warner-bros-82-7-billion-deal-1236601034/ · CNBC, &ldquo;Netflix Warner Bros. Discovery deal,&rdquo; Dec 5, 2025. https://www.cnbc.com/2025/12/05/neflix-warner-bros-discovery-deal.html&#160;<a class="footnote-backref" href="#fnref:3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:6">
+<p>WBD press release, &ldquo;Warner Bros. Discovery Board of Directors Unanimously Recommends Shareholders Reject Paramount Tender Offer,&rdquo; Dec 17, 2025. https://ir.wbd.com/news-and-events/financial-news/financial-news-details/2025/Warner-Bros&ndash;Discovery-Board-of-Directors-Unanimously-Recommends-Shareholders-Reject-Paramount-Tender-Offer/default.aspx · CNBC, &ldquo;WBD board Paramount Skydance reject value,&rdquo; Dec 17, 2025. https://www.cnbc.com/2025/12/17/wbd-board-paramount-skydance-reject-value.html&#160;<a class="footnote-backref" href="#fnref:6" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:7">
+<p>Axios, &ldquo;Paramount Warner Bros. Discovery,&rdquo; Feb 24, 2026. https://www.axios.com/2026/02/24/paramount-warner-bros-discovery&#160;<a class="footnote-backref" href="#fnref:7" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:8">
+<p>Axios, &ldquo;Paramount Warner Bros. Discovery,&rdquo; Feb 24, 2026. https://www.axios.com/2026/02/24/paramount-warner-bros-discovery · Variety, &ldquo;Paramount Skydance Larry Ellison Irrevocable Personal Guarantee Warner Bros. Discovery,&rdquo; Dec 2025. https://variety.com/2025/tv/news/paramount-skydance-larry-ellison-irrevocable-personal-guarantee-warner-bros-discovery-1236614728/ · Variety, &ldquo;Netflix Declines Raise Bid Warner Bros. Discovery,&rdquo; Feb 26, 2026. https://variety.com/2026/tv/news/netflix-declines-raise-bid-warner-bros-discovery-1236674149/ · Variety, &ldquo;Paramount Skydance Funding Saudi Arabia Qatar Abu Dhabi Funds,&rdquo; April 2026. https://variety.com/2026/tv/news/paramount-skydance-funding-saudi-arabia-qatar-abu-dhabi-funds-warner-bros-deal-1236709251/&#160;<a class="footnote-backref" href="#fnref:8" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:13">
+<p>Variety, &ldquo;Paramount Skydance Larry Ellison Irrevocable Personal Guarantee Warner Bros. Discovery,&rdquo; Dec 2025. https://variety.com/2025/tv/news/paramount-skydance-larry-ellison-irrevocable-personal-guarantee-warner-bros-discovery-1236614728/&#160;<a class="footnote-backref" href="#fnref:13" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:20">
+<p>WBD press release, &ldquo;Warner Bros. Discovery Reports Fourth Quarter and Full Year 2025 Results.&rdquo; https://www.wbd.com/news/warner-bros-discovery-reports-fourth-quarter-and-full-year-2025-results · TheWrap, &ldquo;Warner Bros. Discovery earnings Q4 2025.&rdquo; https://www.thewrap.com/industry-news/business/warner-bros-discovery-earnings-q4-2025/&#160;<a class="footnote-backref" href="#fnref:20" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:26">
+<p>Variety, &ldquo;Paramount Skydance Funding Saudi Arabia Qatar Abu Dhabi Funds,&rdquo; April 2026. https://variety.com/2026/tv/news/paramount-skydance-funding-saudi-arabia-qatar-abu-dhabi-funds-warner-bros-deal-1236709251/ · Deadline, &ldquo;Paramount WBD Merger Foreign Backing Gulf Funds Deal,&rdquo; April 2026. https://deadline.com/2026/04/paramount-wbd-merger-foreign-backing-gulf-funds-deal-1236780058/&#160;<a class="footnote-backref" href="#fnref:26" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:27">
+<p>Variety, &ldquo;Senators Demand FCC Foreign Investment Review Paramount Warner Bros. Deal,&rdquo; April 2026. https://variety.com/2026/tv/news/senators-demand-fcc-foreign-investment-review-paramount-warner-bros-deal-1236696679/ · NBC News, &ldquo;Warner Bros. Discovery Paramount Democratic Lawmakers.&rdquo; https://www.nbcnews.com/business/media/warner-bros-discovery-paramount-democratic-lawmakers-rcna260947&#160;<a class="footnote-backref" href="#fnref:27" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:28">
+<p>WBD press release, &ldquo;Warner Bros. Discovery Separate Two Leading Media Companies,&rdquo; June 9, 2025. https://www.wbd.com/news/warner-bros-discovery-separate-two-leading-media-companies · CNN, &ldquo;Warner Bros. Discovery split,&rdquo; June 9, 2025. https://www.cnn.com/2025/06/09/media/warner-bros-discovery-split · Hollywood Reporter, &ldquo;Warner Bros. Discovery Split Two Streaming Studios Networks.&rdquo; https://www.hollywoodreporter.com/business/business-news/warner-bros-discovery-split-two-streaming-studios-networks-1236259800/&#160;<a class="footnote-backref" href="#fnref:28" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:29">
+<p>Hollywood Reporter, &ldquo;Warner Bros. Discovery Debt Billions to TV Networks Company.&rdquo; https://www.hollywoodreporter.com/business/business-news/warner-bros-discovery-debt-billions-to-tv-networks-company-1236259848/ · WBD IR, Warner Bros. Discovery to Separate into Two Leading Media Companies. https://ir.corporate.discovery.com/news-and-events/financial-news/financial-news-details/2025/Warner-Bros&ndash;Discovery-to-Separate-into-Two-Leading-Media-Companies/default.aspx&#160;<a class="footnote-backref" href="#fnref:29" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:30">
+<p>CNBC, &ldquo;Paramount Skydance Warner Bros. Discovery Bid Update,&rdquo; Sept 19, 2025. https://www.cnbc.com/2025/09/19/paramount-skydance-warner-bros-discovery-bid-update.html&#160;<a class="footnote-backref" href="#fnref:30" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:31">
+<p>Deadline, &ldquo;Paramount Netflix Comcast Submit WBD Bids,&rdquo; Nov 2025. https://deadline.com/2025/11/paramount-netflix-comcast-submit-wbd-bids-1236625396/ · CNBC, &ldquo;Warner Bros. Discovery WBD bids Paramount Comcast Netflix,&rdquo; Nov 21, 2025. https://www.cnbc.com/2025/11/21/warner-bros-discovery-wbd-bids-paramount-comcast-netflix.html&#160;<a class="footnote-backref" href="#fnref:31" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:32">
+<p>CNBC, &ldquo;FCC Chair Brendan Carr WBD Paramount Merger Deal Netflix,&rdquo; Mar 3, 2026. https://www.cnbc.com/2026/03/03/fcc-chair-brendan-carr-wbd-paramount-merger-deal-netflix.html&#160;<a class="footnote-backref" href="#fnref:32" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:33">
+<p>Deadline, &ldquo;Paramount Warner Bros. Merger Reactions,&rdquo; Feb 2026. https://deadline.com/2026/02/paramount-warner-bros-merger-reactions-1236738004/ · Spectrum News, &ldquo;More than 1,400 Hollywood figures sign letter opposing Paramount WBD merger,&rdquo; April 14, 2026. https://mynews13.com/fl/orlando/entertainment/2026/04/14/more-than-1-400-hollywood-figures-sign-letter-opposing-paramount-wbd-merger&#160;<a class="footnote-backref" href="#fnref:33" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:34">
+<p>Hollywood Reporter, &ldquo;Top Theater Chief Paramount Warner Bros. Merger.&rdquo; https://www.hollywoodreporter.com/news/general-news/top-theater-chief-paramount-warner-bros-merger-1236563798/&#160;<a class="footnote-backref" href="#fnref:34" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:35">
+<p>Bloomberg / Business Upturn, UK Competition Authorities May Investigate Paramount&rsquo;s $110 Billion Acquisition. https://www.businessupturn.com/entertainment/uk-competition-authorities-may-investigate-paramounts-110-billion-acquisition-of-warner-bros-discovery-full-story-of-the-deal-explained/ · DOJ Antitrust Division public statements on Paramount-WBD review.&#160;<a class="footnote-backref" href="#fnref:35" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:36">
+<p>Variety, &ldquo;Paramount Skydance Pay Warner Bros. Discovery Shareholders Deal Not Completed End of 2026.&rdquo; https://variety.com/2026/biz/news/paramount-skydance-pay-warner-bros-discovery-shareholders-deal-not-completed-end-of-2026-1236658043/&#160;<a class="footnote-backref" href="#fnref:36" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:37">
+<p>General Delaware law reference; see (<em>Revlon, Inc. v. MacAndrews &amp; Forbes Holdings</em>, 506 A.2d 173 (Del. 1986). Delaware Supreme Court — board duty to maximize shareholder value in change-of-control transactions.) for <em>Revlon</em> doctrine&#160;<a class="footnote-backref" href="#fnref:37" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</body>
+</html>

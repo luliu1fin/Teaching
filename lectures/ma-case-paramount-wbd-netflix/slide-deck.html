@@ -1,0 +1,793 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Battle for Warner Bros. Discovery — M&A Live Case</title>
+<style>
+  :root {
+    --navy: #0e1a2b;
+    --navy-2: #152840;
+    --ink: #0b0f14;
+    --cream: #f7f3ea;
+    --paper: #fbf9f4;
+    --muted: #6b7280;
+    --crimson: #b21f2d;
+    --crimson-soft: #e05766;
+    --accent: #c99a3c;
+    --rule: rgba(255,255,255,0.14);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    font-family: "Georgia", "Cambria", "Times New Roman", serif;
+    background: #111;
+    color: var(--ink);
+  }
+  body { position: relative; }
+
+  .deck {
+    width: 100vw;
+    height: 100vh;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .slide {
+    position: absolute;
+    inset: 0;
+    padding: 6vh 9vw;
+    display: none;
+    flex-direction: column;
+    justify-content: flex-start;
+    background: var(--paper);
+    color: var(--ink);
+  }
+  .slide.active { display: flex; }
+
+  /* Variants */
+  .slide.dark { background: var(--navy); color: var(--cream); }
+  .slide.dark h1, .slide.dark h2, .slide.dark h3 { color: var(--cream); }
+  .slide.reveal-banner::before {
+    content: "REVEAL · FEB 17 → APR 23, 2026";
+    position: absolute;
+    top: 2.2vh;
+    left: 9vw;
+    font-family: "Helvetica Neue", "Arial", sans-serif;
+    font-size: 0.75rem;
+    letter-spacing: 0.4em;
+    color: var(--accent);
+    font-weight: 700;
+  }
+  .slide.dark.reveal-banner { background: #060c16; }
+
+  /* Title block */
+  h1 {
+    font-family: "Helvetica Neue", "Arial Black", sans-serif;
+    font-size: 3.4rem;
+    line-height: 1.05;
+    letter-spacing: -0.02em;
+    color: var(--navy);
+    margin-bottom: 0.6rem;
+    font-weight: 900;
+  }
+  .slide.title h1 {
+    font-size: 4.6rem;
+    max-width: 15ch;
+  }
+  h2 {
+    font-family: "Helvetica Neue", "Arial", sans-serif;
+    font-size: 2.1rem;
+    font-weight: 700;
+    color: var(--navy);
+    margin-bottom: 1rem;
+    letter-spacing: -0.01em;
+  }
+  h3 {
+    font-family: "Helvetica Neue", "Arial", sans-serif;
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: var(--navy);
+    margin-bottom: 0.5rem;
+    letter-spacing: 0.01em;
+  }
+  .eyebrow {
+    font-family: "Helvetica Neue", "Arial", sans-serif;
+    font-size: 0.85rem;
+    letter-spacing: 0.32em;
+    color: var(--crimson);
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-bottom: 1.5rem;
+  }
+  .slide.dark .eyebrow { color: var(--accent); }
+  .subtitle {
+    font-size: 1.5rem;
+    font-style: italic;
+    color: var(--muted);
+    max-width: 35ch;
+    line-height: 1.4;
+  }
+  p, li {
+    font-size: 1.35rem;
+    line-height: 1.55;
+    max-width: 40ch;
+  }
+  ul, ol { margin-left: 1.4rem; }
+  li { margin-bottom: 0.4rem; }
+
+  /* Timeline table */
+  table {
+    border-collapse: collapse;
+    width: 100%;
+    margin-top: 1rem;
+    font-size: 1.05rem;
+  }
+  th, td {
+    padding: 0.55rem 0.9rem;
+    text-align: left;
+    border-bottom: 1px solid rgba(14,26,43,0.12);
+    vertical-align: top;
+  }
+  th {
+    font-family: "Helvetica Neue", sans-serif;
+    font-weight: 700;
+    font-size: 0.82rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--muted);
+    border-bottom: 2px solid var(--navy);
+  }
+  td.when {
+    font-family: "Helvetica Neue", sans-serif;
+    font-weight: 600;
+    color: var(--crimson);
+    white-space: nowrap;
+    width: 22%;
+  }
+  tr.here td { background: rgba(178,31,45,0.08); font-weight: 700; color: var(--crimson); }
+  .slide.dark table { color: var(--cream); }
+  .slide.dark th { color: var(--accent); border-bottom-color: var(--accent); }
+  .slide.dark td { border-bottom-color: var(--rule); }
+  .slide.dark td.when { color: var(--crimson-soft); }
+
+  /* Two-column comparison */
+  .compare {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2.5rem;
+    margin-top: 0.5rem;
+  }
+  .compare .col {
+    background: #fff;
+    border-top: 6px solid var(--navy);
+    padding: 1.4rem 1.5rem;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+  }
+  .compare .col.netflix { border-top-color: var(--crimson); }
+  .compare .col.paramount { border-top-color: var(--navy); }
+  .compare .col h3 { margin-bottom: 0.8rem; font-size: 1.25rem; }
+  .compare .col dl { display: grid; grid-template-columns: auto 1fr; gap: 0.25rem 0.9rem; }
+  .compare .col dt { color: var(--muted); font-size: 0.9rem; font-family: "Helvetica Neue", sans-serif; padding-top: 0.15rem; }
+  .compare .col dd { font-size: 1.1rem; font-weight: 600; }
+
+  /* Ticks/bullets with visual */
+  .topics {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 1rem;
+    margin-top: 2rem;
+  }
+  .topic {
+    background: #fff;
+    padding: 1rem;
+    border-top: 4px solid var(--crimson);
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+  }
+  .topic .letter {
+    font-family: "Helvetica Neue", sans-serif;
+    font-size: 2rem;
+    font-weight: 900;
+    color: var(--crimson);
+    line-height: 1;
+  }
+  .topic .question {
+    font-family: "Georgia", "Cambria", serif;
+    font-style: italic;
+    font-size: 1.05rem;
+    line-height: 1.3;
+    margin-top: 0.55rem;
+    color: var(--navy);
+    min-height: 3.2em;
+  }
+  .topic .name {
+    font-family: "Helvetica Neue", sans-serif;
+    font-size: 0.72rem;
+    margin-top: 0.7rem;
+    padding-top: 0.55rem;
+    border-top: 1px solid rgba(14,26,43,0.12);
+    line-height: 1.25;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  /* Vote options */
+  .ballot {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+    margin-top: 2rem;
+  }
+  .ballot label {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    font-size: 1.5rem;
+    font-family: "Helvetica Neue", sans-serif;
+  }
+  .ballot .box {
+    width: 1.4rem;
+    height: 1.4rem;
+    border: 2px solid var(--navy);
+    flex-shrink: 0;
+    margin-top: 0.2rem;
+  }
+  .slide.dark .ballot .box { border-color: var(--cream); }
+
+  /* Quote */
+  blockquote {
+    font-family: "Georgia", serif;
+    font-size: 1.8rem;
+    line-height: 1.4;
+    font-style: italic;
+    color: var(--navy);
+    border-left: 5px solid var(--crimson);
+    padding: 0.5rem 0 0.5rem 1.5rem;
+    margin: 1.5rem 0 0.8rem;
+    max-width: 32ch;
+  }
+  .slide.dark blockquote { color: var(--cream); border-left-color: var(--accent); }
+  .attrib {
+    font-family: "Helvetica Neue", sans-serif;
+    font-size: 1rem;
+    color: var(--muted);
+    margin-top: 0.4rem;
+  }
+  .slide.dark .attrib { color: var(--accent); }
+
+  /* Rules/stakeholders list */
+  .numbered {
+    counter-reset: step;
+    list-style: none;
+    margin-left: 0;
+  }
+  .numbered li {
+    counter-increment: step;
+    position: relative;
+    padding-left: 3rem;
+    margin-bottom: 0.8rem;
+    font-size: 1.3rem;
+  }
+  .numbered li::before {
+    content: counter(step);
+    position: absolute;
+    left: 0;
+    top: -0.1rem;
+    font-family: "Helvetica Neue", sans-serif;
+    font-weight: 900;
+    font-size: 1.5rem;
+    color: var(--crimson);
+    width: 2.2rem;
+  }
+
+  /* Big stat */
+  .bigstat {
+    font-family: "Helvetica Neue", sans-serif;
+    font-size: 8rem;
+    font-weight: 900;
+    color: var(--crimson);
+    line-height: 1;
+    letter-spacing: -0.04em;
+  }
+
+  /* Footer */
+  .footer {
+    position: absolute;
+    bottom: 2vh;
+    left: 9vw;
+    right: 9vw;
+    display: flex;
+    justify-content: space-between;
+    font-family: "Helvetica Neue", sans-serif;
+    font-size: 0.72rem;
+    color: var(--muted);
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+  }
+  .slide.dark .footer { color: var(--accent); opacity: 0.7; }
+
+  /* Accent ribbon on title slide */
+  .slide.title {
+    background: linear-gradient(160deg, var(--navy) 0%, var(--navy-2) 100%);
+    color: var(--cream);
+  }
+  .slide.title h1 { color: var(--cream); }
+  .slide.title .eyebrow { color: var(--crimson-soft); }
+  .slide.title .subtitle { color: rgba(247,243,234,0.75); }
+  .slide.title::after {
+    content: "";
+    position: absolute;
+    top: 0; bottom: 0;
+    right: 0;
+    width: 9px;
+    background: var(--crimson);
+  }
+
+  /* Progress indicator */
+  .progress {
+    position: fixed;
+    bottom: 0; left: 0;
+    height: 4px;
+    background: var(--crimson);
+    z-index: 10;
+    transition: width 0.25s ease;
+  }
+  .nav-help {
+    position: fixed;
+    bottom: 10px;
+    right: 12px;
+    font-family: "Helvetica Neue", sans-serif;
+    font-size: 0.7rem;
+    color: rgba(107,114,128,0.6);
+    letter-spacing: 0.1em;
+    z-index: 10;
+  }
+  .slide-num {
+    position: absolute;
+    top: 2.2vh;
+    right: 9vw;
+    font-family: "Helvetica Neue", sans-serif;
+    font-size: 0.8rem;
+    letter-spacing: 0.2em;
+    color: var(--muted);
+    font-weight: 600;
+  }
+  .slide.dark .slide-num { color: var(--accent); opacity: 0.7; }
+
+  /* Responsive type for small screens (projector is usually fine) */
+  @media (max-width: 900px) {
+    .slide { padding: 4vh 6vw; }
+    h1 { font-size: 2.4rem; }
+    .slide.title h1 { font-size: 3.2rem; }
+    h2 { font-size: 1.5rem; }
+    p, li { font-size: 1.05rem; }
+    .topics { grid-template-columns: repeat(2, 1fr); }
+  }
+
+  /* Print: one slide per page, all visible */
+  @page { size: 13.333in 7.5in; margin: 0; }
+  @media print {
+    html, body { width: auto; height: auto; overflow: visible; background: #fff; }
+    .deck { position: static; width: auto; height: auto; overflow: visible; }
+    .slide {
+      position: relative !important;
+      display: flex !important;
+      width: 13.333in;
+      height: 7.5in;
+      padding: 0.45in 0.7in;
+      page-break-after: always;
+      break-inside: avoid;
+      inset: auto;
+    }
+    .slide:last-child { page-break-after: auto; }
+    .progress, .nav-help { display: none !important; }
+    /* Ensure backgrounds print */
+    * { -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
+  }
+</style>
+</head>
+<body>
+
+<div class="deck" id="deck">
+
+<!-- SLIDE 1 — Title -->
+<section class="slide title active" data-n="1">
+  <div class="eyebrow">FNCE2510 &middot; The Finance of Buyouts and Acquisitions</div>
+  <div style="font-family: 'Helvetica Neue', sans-serif; font-size: 0.85rem; letter-spacing: 0.15em; color: rgba(247,243,234,0.6); margin-bottom: 2rem; margin-top: -0.8rem;">Prof. Lu Liu &middot; Live Case Study</div>
+  <h1>The Battle for Warner&nbsp;Bros. Discovery</h1>
+  <p class="subtitle">Three camps. One vote.<br>The date is Feb 21, 2026.</p>
+  <div class="slide-num">01 / 20</div>
+</section>
+
+<!-- SLIDE 2 — The question -->
+<section class="slide" data-n="2">
+  <div class="eyebrow">The question on the table</div>
+  <blockquote>
+    By the end of class, the WBD camp will decide who — if anyone — wins the largest media merger since AT&amp;T–Time Warner.
+  </blockquote>
+  <p style="margin-top: 2rem; font-size: 1.2rem; color: var(--muted);">You have the same information the real board had on February 21, 2026. You decide what they decide next.</p>
+  <div class="slide-num">02 / 20</div>
+  <div class="footer"><span>FNCE2510 &middot; Prof. Lu Liu</span><span>Case frozen: Feb 21, 2026</span></div>
+</section>
+
+<!-- SLIDE 3 — Timeline -->
+<section class="slide" data-n="3">
+  <div class="eyebrow">Timeline at a glance</div>
+  <h2>How we got here</h2>
+  <table>
+    <thead><tr><th>When</th><th>What</th></tr></thead>
+    <tbody>
+      <tr><td class="when">Jun 9, 2025</td><td>WBD announces split: Streaming &amp; Studios + Global Networks</td></tr>
+      <tr><td class="when">Aug 7, 2025</td><td>Paramount Skydance merger closes — David Ellison (son of Oracle's Larry) becomes CEO</td></tr>
+      <tr><td class="when">Sep 2025</td><td>Ellison approaches David Zaslav (WBD CEO) with a ~$19/share offer</td></tr>
+      <tr><td class="when">Nov 20, 2025</td><td>Three-way auction: Paramount, Netflix, and Comcast (owner of NBCUniversal)</td></tr>
+      <tr><td class="when">Dec 5, 2025</td><td>WBD signs with Netflix — $82.7B enterprise value</td></tr>
+      <tr><td class="when">Dec 8, 2025</td><td>Paramount goes hostile: $30/share tender offer directly to WBD shareholders</td></tr>
+      <tr><td class="when">Dec 17, 2025</td><td>WBD board unanimously rejects Paramount</td></tr>
+      <tr><td class="when">Feb 17, 2026</td><td>Netflix waives its no-shop clause — WBD may now negotiate with Paramount</td></tr>
+      <tr><td class="when">Feb 20, 2026</td><td>Paramount raises to $31 all-cash; Larry Ellison adds a $40.4B personal guarantee</td></tr>
+      <tr class="here"><td class="when">Feb 21, 2026</td><td>← YOU ARE HERE</td></tr>
+    </tbody>
+  </table>
+  <div class="slide-num">03 / 20</div>
+</section>
+
+<!-- SLIDE 4 — Two offers -->
+<section class="slide" data-n="4">
+  <div class="eyebrow">Two offers on the table</div>
+  <h2>The decision space</h2>
+  <div class="compare">
+    <div class="col netflix">
+      <h3>Netflix</h3>
+      <dl>
+        <dt>Per-share</dt><dd>~$27.75 blended</dd>
+        <dt>Form</dt><dd>$23.25 cash + $4.50 NFLX stock</dd>
+        <dt>Enterprise value</dt><dd>$82.7B</dd>
+        <dt>Premium to unaffected</dt><dd>121%</dd>
+        <dt>What's bought</dt><dd>Streaming &amp; Studios only</dd>
+        <dt>Financing</dt><dd>Netflix balance sheet</dd>
+      </dl>
+    </div>
+    <div class="col paramount">
+      <h3>Paramount Skydance</h3>
+      <dl>
+        <dt>Per-share</dt><dd>$31.00 all-cash</dd>
+        <dt>Form</dt><dd>All cash</dd>
+        <dt>Enterprise value</dt><dd>$110.9B</dd>
+        <dt>Premium to unaffected</dt><dd>147%</dd>
+        <dt>What's bought</dt><dd>Entire WBD</dd>
+        <dt>Financing</dt><dd>Ellison $40.4B + Gulf sovereign funds</dd>
+      </dl>
+    </div>
+  </div>
+  <p style="margin-top: 1.1rem; color: var(--muted); font-size: 0.92rem; font-style: italic;">&ldquo;Unaffected&rdquo; share price = WBD's stock before any deal news broke (Sep 2025): $12.54. Premium = how much each offer pays over that baseline.</p>
+  <div class="slide-num">04 / 20</div>
+</section>
+
+<!-- SLIDE 5 — Rules -->
+<section class="slide" data-n="5">
+  <div class="eyebrow">Rules of engagement</div>
+  <h2>How this will run</h2>
+  <ol class="numbered" style="margin-top:1.5rem;">
+    <li>Read your camp brief — silent, 8 minutes</li>
+    <li>Form groups of 4–5 within your camp; each group picks <em>ONE</em> topic (camp coordinates to cover all five)</li>
+    <li>Deliberate 15 minutes — a 2-min position + defense against cross-exam</li>
+    <li>Present by topic: Lead &rarr; Rebut &rarr; WBD response, then open floor</li>
+    <li>Netflix &amp; Paramount deliver closing arguments; then <strong>WBD camp votes.</strong></li>
+    <li>Reveal &amp; debrief</li>
+  </ol>
+  <div class="slide-num">05 / 20</div>
+</section>
+
+<!-- SLIDE 6 — Form groups -->
+<section class="slide dark" data-n="6">
+  <div class="eyebrow">Now</div>
+  <h1 style="max-width:18ch;">Read your brief. Form your groups.</h1>
+  <p style="margin-top:2rem; font-size:1.4rem; color: var(--cream); max-width:48ch;">8 minutes silent reading. Then form groups of 4–5 within your camp. Each group picks <em>ONE</em> topic &mdash; coordinate within your camp so all five are covered.</p>
+  <div class="slide-num">06 / 20</div>
+</section>
+
+<!-- SLIDE 7 — Topics -->
+<section class="slide" data-n="7">
+  <div class="eyebrow">15 minutes to deliberate</div>
+  <h2>Five questions.</h2>
+  <p style="margin-top:-0.4rem; font-size:1.1rem; color: var(--muted); max-width: 68ch;">Pick <strong>one</strong>. Each question is framed from <em>your camp's</em> POV in <strong>§7 "Topic Prep"</strong>. Prepare a 2-min <em>statement</em> + your <em>defense</em> against cross-exam (§9).</p>
+  <div class="topics">
+    <div class="topic">
+      <div class="letter">A</div>
+      <div class="question">"Why this deal, why now?"</div>
+      <div class="name">Strategic rationale</div>
+    </div>
+    <div class="topic">
+      <div class="letter">B</div>
+      <div class="question">"What's the right price — and how do you pay?"</div>
+      <div class="name">Value &amp; financing</div>
+    </div>
+    <div class="topic">
+      <div class="letter">C</div>
+      <div class="question">"Can this deal actually close in 18 months?"</div>
+      <div class="name">Regulatory &amp; political risk</div>
+    </div>
+    <div class="topic">
+      <div class="letter">D</div>
+      <div class="question">"Can the combined company actually work?"</div>
+      <div class="name">Content, synergy, integration</div>
+    </div>
+    <div class="topic">
+      <div class="letter">E</div>
+      <div class="question">"When do you walk?"</div>
+      <div class="name">Walk-away / stand-alone</div>
+    </div>
+  </div>
+  <p style="margin-top:1.4rem; color: var(--muted); font-size:1rem;">Produce, for each topic: a 2-minute position + one concession or red line.</p>
+  <div class="slide-num">07 / 20</div>
+</section>
+
+<!-- SLIDE 8 — Running order -->
+<section class="slide" data-n="8">
+  <div class="eyebrow">Running order — 50 minutes</div>
+  <h2>Who goes when</h2>
+  <p style="margin-top:-0.2rem; font-size:1.1rem; color: var(--muted); max-width:60ch;">We cycle through topics A → E. All three camps speak on every topic. <strong>Lead</strong> defends the strongest card; <strong>rebut</strong> counters; <strong>WBD</strong> always responds last as the decider.</p>
+  <table style="margin-top: 0.8rem; font-size: 1.1rem;">
+    <thead>
+      <tr>
+        <th style="width: 32%;">Topic</th>
+        <th style="width: 22%;">1st · Lead (2 min)</th>
+        <th style="width: 22%;">2nd · Rebut (2 min)</th>
+        <th style="width: 24%;">3rd · WBD response (2 min)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td><strong>A</strong> · Why this deal?</td>                <td style="color: var(--crimson); font-weight:700;">Netflix</td>   <td>Paramount</td> <td style="color: var(--navy); font-weight:700;">WBD</td></tr>
+      <tr><td><strong>B</strong> · What's the right price?</td>       <td style="color: var(--crimson); font-weight:700;">Paramount</td> <td>Netflix</td>   <td style="color: var(--navy); font-weight:700;">WBD</td></tr>
+      <tr><td><strong>C</strong> · Can it close in 18 months?</td>    <td style="color: var(--crimson); font-weight:700;">Netflix</td>   <td>Paramount</td> <td style="color: var(--navy); font-weight:700;">WBD</td></tr>
+      <tr><td><strong>D</strong> · Can the combined company actually work?</td>    <td style="color: var(--crimson); font-weight:700;">Paramount</td> <td>Netflix</td>   <td style="color: var(--navy); font-weight:700;">WBD</td></tr>
+      <tr><td><strong>E</strong> · When do you walk?</td>             <td style="color: var(--crimson); font-weight:700;">Netflix</td>   <td>Paramount</td> <td style="color: var(--navy); font-weight:700;">WBD</td></tr>
+    </tbody>
+  </table>
+  <p style="margin-top: 1.1rem; color: var(--muted); font-size: 1rem;"><strong>10 minutes per topic:</strong> 3 &times; 2 min structured statements, then 4 min open floor. Any student in any camp can challenge or question.</p>
+  <div class="slide-num">08 / 20</div>
+</section>
+
+<!-- SLIDE 9 — Closing args + vote -->
+<section class="slide dark" data-n="9">
+  <div class="eyebrow">Decision time</div>
+  <h1>Closing arguments &rarr; vote</h1>
+  <ol style="margin-top: 1.5rem; font-family: 'Helvetica Neue', sans-serif; font-size: 1.35rem; color: var(--cream); max-width: 52ch;">
+    <li style="margin-bottom: 0.6rem;"><strong style="color: var(--crimson-soft);">Netflix</strong> &mdash; one-sentence closing argument</li>
+    <li style="margin-bottom: 0.6rem;"><strong style="color: var(--accent);">Paramount</strong> &mdash; one-sentence closing argument</li>
+    <li style="margin-bottom: 0.6rem;"><strong>WBD camp</strong> casts ballots:</li>
+  </ol>
+  <div class="ballot" style="margin-top: 1rem;">
+    <label><span class="box"></span><span>Accept the Netflix merger agreement as signed.</span></label>
+    <label><span class="box"></span><span>Declare Paramount's $31/share offer a "Superior Proposal."</span></label>
+    <label><span class="box"></span><span>Reject both &mdash; proceed with the stand-alone split.</span></label>
+  </div>
+  <div class="slide-num">09 / 20</div>
+</section>
+
+<!-- SLIDE 10 — Concepts covered -->
+<section class="slide" data-n="10">
+  <div class="eyebrow">What you've just practiced</div>
+  <h2>Buyouts &amp; Acquisitions concepts in play</h2>
+  <ul style="margin-top:1rem; columns: 2; column-gap: 2.8rem; max-width: none; font-size: 1rem;">
+    <li><strong>Superior Proposal</strong> — contractual escape hatch letting a target leave a signed deal for a better bid</li>
+    <li><strong>Revlon</strong> duty — Delaware law: once the company is in play, the board must maximize shareholder value</li>
+    <li><strong>Breakup fee</strong> — target pays acquirer if it walks to another bid</li>
+    <li><strong>Match rights</strong> — original acquirer's right to match a superior bid before the target terminates</li>
+    <li><strong>Hostile tender offer</strong> — bid made directly to shareholders, bypassing the board</li>
+    <li><strong>Cash vs. stock</strong> consideration — certainty vs. acquirer's share-price risk</li>
+    <li><strong>Leverage &amp; financing stack</strong> — acquirer's debt load, personal guarantees, sovereign-fund capital</li>
+    <li><strong>Linear vs. streaming</strong> assets — scheduled cable/broadcast vs. on-demand; core to this deal's strategic math</li>
+    <li><strong>FCC §310</strong> — foreign-ownership limits on broadcast licensees</li>
+    <li><strong>DOJ antitrust</strong> — merger competition review</li>
+    <li><strong>Stakeholder vs. shareholder</strong> — whose interests the board owes</li>
+  </ul>
+  <div class="slide-num">10 / 20</div>
+</section>
+
+<!-- SLIDE 11 — Analyst voices -->
+<section class="slide" data-n="11">
+  <div class="eyebrow">Wall Street talks</div>
+  <h2>Analyst voices</h2>
+  <blockquote>Piling linear TV assets atop linear TV assets is not the right answer.</blockquote>
+  <div class="attrib">— Richard Greenfield, LightShed Partners</div>
+  <blockquote>We prefer WBD stand-alone... a beast of a mostly linear company.</blockquote>
+  <div class="attrib">— Steven Cahall, Wells Fargo</div>
+  <blockquote>Desperate times, desperate measures.</blockquote>
+  <div class="attrib">— Robert Fishman, MoffettNathanson</div>
+  <div class="slide-num">11 / 20</div>
+</section>
+
+<!-- SLIDE 12 — Precedents -->
+<section class="slide" data-n="12">
+  <div class="eyebrow">Three precedents</div>
+  <h2>What the record shows</h2>
+  <p style="margin-top: 0.4rem; font-size: 1rem; color: var(--muted); max-width: 72ch;">Which precedent favors your camp's argument &mdash; and which one cuts against you?</p>
+  <table style="margin-top: 0.8rem; font-size: 0.95rem;">
+    <thead>
+      <tr>
+        <th style="width: 19%;">Deal</th>
+        <th style="width: 8%;">Year</th>
+        <th>What happened &mdash; and what it implies</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="when">AT&amp;T–Time&nbsp;Warner</td>
+        <td>2018</td>
+        <td>DOJ sued to block; federal judge Richard Leon approved it. <em>Implication:</em> courts approve vertical mergers even over DOJ objection &mdash; <strong>but the combined company unwound within 4 years.</strong></td>
+      </tr>
+      <tr>
+        <td class="when">Disney–Fox</td>
+        <td>2019</td>
+        <td>Approved with Regional Sports Network (RSN) divestitures only. <em>Implication:</em> content consolidation can clear with narrow remedies &mdash; <strong>but it drove the Hollywood job cuts the 1,400-signature opposition letter cites.</strong></td>
+      </tr>
+      <tr>
+        <td class="when">Paramount–Skydance</td>
+        <td>2025</td>
+        <td>FCC approved July 2025 after political controversy over CBS News editorial independence. <em>Implication:</em> Ellison just navigated the FCC &mdash; <strong>but only after editorial concessions.</strong></td>
+      </tr>
+    </tbody>
+  </table>
+  <div class="slide-num">12 / 20</div>
+</section>
+
+<!-- SLIDE 13 — Stakeholders -->
+<section class="slide" data-n="13">
+  <div class="eyebrow">Who's watching</div>
+  <h2>The stakeholders</h2>
+  <ul style="margin-top: 0.4rem; font-size: 1rem; line-height: 1.4; columns: 2; column-gap: 2.5rem; max-width: none; -webkit-column-gap: 2.5rem;">
+    <li style="break-inside: avoid; -webkit-column-break-inside: avoid; margin-bottom: 0.5rem;"><strong>WBD shareholders</strong> &mdash; the only group the board is legally bound to</li>
+    <li style="break-inside: avoid; -webkit-column-break-inside: avoid; margin-bottom: 0.5rem;"><strong>Employees</strong> &mdash; 25,000+ across WBD</li>
+    <li style="break-inside: avoid; -webkit-column-break-inside: avoid; margin-bottom: 0.5rem;"><strong>Creatives</strong> &mdash; 1,400+ signed opposition letter (Apr 14, 2026)</li>
+    <li style="break-inside: avoid; -webkit-column-break-inside: avoid; margin-bottom: 0.5rem;"><strong>Regulators</strong> &mdash; FCC, DOJ, state AGs, UK CMA</li>
+    <li style="break-inside: avoid; -webkit-column-break-inside: avoid; margin-bottom: 0.5rem;"><strong>Politicians</strong> &mdash; Senate Democrats demanding foreign-investment review</li>
+    <li style="break-inside: avoid; -webkit-column-break-inside: avoid; margin-bottom: 0.5rem;"><strong>Theater owners</strong> &mdash; National Association of Theatre Owners (NATO) has pledged to fight</li>
+    <li style="break-inside: avoid; -webkit-column-break-inside: avoid; margin-bottom: 0.5rem;"><strong>Audiences</strong> &mdash; long-run content choice</li>
+  </ul>
+  <div style="margin-top: 1rem; padding: 0.7rem 1.1rem; background: #fff; border-left: 5px solid var(--crimson); max-width: 78ch; box-shadow: 0 1px 4px rgba(0,0,0,0.06);">
+    <p style="font-size: 1.05rem; color: var(--navy); font-family: 'Helvetica Neue','Arial',sans-serif; font-weight: 600; margin: 0; line-height: 1.4;">The board's vote must turn on shareholder value (<em>Revlon</em> duty). Everyone else can lobby, protest, or sue &mdash; but they do not vote.</p>
+  </div>
+  <div class="slide-num">13 / 20</div>
+</section>
+
+<!-- SLIDE 16 — Reveal 1 -->
+<section class="slide dark reveal-banner" data-n="16">
+  <h2 style="color: var(--cream); margin-top: 3rem;">Feb 17, 2026</h2>
+  <p style="font-size: 2rem; line-height:1.35; margin-top:1rem; max-width:40ch; color: var(--cream);">Netflix waives its no-shop clause &mdash; WBD may now negotiate directly with Paramount.</p>
+  <h2 style="color: var(--cream); margin-top: 2.5rem;">Feb 24, 2026</h2>
+  <p style="font-size: 2rem; line-height:1.35; margin-top:1rem; max-width:36ch; color: var(--cream);">Paramount raises to <strong style="color:var(--crimson-soft);">$31.00/share all-cash.</strong></p>
+  <div class="slide-num">16 / 20</div>
+</section>
+
+<!-- SLIDE 17 — Reveal 2 -->
+<section class="slide dark reveal-banner" data-n="17">
+  <h2 style="color: var(--cream); margin-top: 2.5rem;">Feb 26, 2026</h2>
+  <p style="font-size: 1.7rem; line-height:1.4; margin-top:1rem; max-width:44ch; color: var(--cream);">WBD board <strong style="color:var(--crimson-soft);">unanimously declares</strong> Paramount's revised offer a &ldquo;Superior Proposal.&rdquo;</p>
+  <p style="font-size: 1.7rem; line-height:1.4; margin-top:1.3rem; max-width:44ch; color: var(--cream);">Netflix <strong style="color:var(--crimson-soft);">formally waives</strong> its match rights.</p>
+  <p style="font-size: 0.95rem; line-height:1.45; margin-top:1.5rem; max-width:60ch; color: var(--accent); font-style: italic;">Superior Proposal = the contractual escape clause in Netflix's merger agreement that lets WBD terminate for a better bid. Match rights = Netflix's right to match Paramount's terms; they declined.</p>
+  <div class="slide-num">17 / 20</div>
+</section>
+
+<!-- SLIDE 18 — Reveal 3 -->
+<section class="slide dark reveal-banner" data-n="18">
+  <h2 style="color: var(--cream); margin-top: 1.8rem;">Feb 27, 2026</h2>
+  <p style="font-size: 1.55rem; line-height:1.4; margin-top:0.8rem; max-width:44ch; color: var(--cream);">Paramount pays Netflix the <strong style="color:var(--crimson-soft);">$2.8B termination fee</strong> &mdash; the breakup penalty in the Dec 5 merger agreement for taking a superior offer.</p>
+  <blockquote style="color: var(--cream); border-left-color: var(--accent); margin-top:1.3rem; font-size:1.5rem;">&ldquo;$2.8 billion in our pocket that we didn't have a few weeks ago.&rdquo;</blockquote>
+  <div class="attrib" style="color: var(--accent);">&mdash; Spencer Neumann, Netflix CFO</div>
+
+  <h2 style="color: var(--cream); margin-top: 1.8rem;">Apr 16, 2026</h2>
+  <p style="font-size: 1.55rem; line-height:1.4; margin-top:0.8rem; max-width:50ch; color: var(--cream);"><strong style="color:var(--crimson-soft);">Reed Hastings</strong> &mdash; Netflix co-founder and Executive Chairman &mdash; announces he will leave the board at the June 2026 annual meeting.</p>
+  <p style="font-size: 0.95rem; line-height:1.4; margin-top:0.4rem; max-width:55ch; color: var(--accent); font-style: italic;">Netflix says it is unrelated to the WBD bid. Timing: seven weeks after the deal collapsed.</p>
+  <div class="slide-num">18 / 20</div>
+</section>
+
+<!-- SLIDE 19 — Reveal 4 -->
+<section class="slide dark reveal-banner" data-n="19">
+  <h2 style="color: var(--cream); margin-top: 2.5rem;">The road to the shareholder vote</h2>
+  <ul style="margin-top:1.2rem; color: var(--cream);">
+    <li><strong style="color:var(--crimson-soft);">Apr 14, 2026:</strong> 1,400+ Hollywood figures sign open letter opposing the merger</li>
+    <li><strong style="color:var(--crimson-soft);">Apr 23, 2026:</strong> WBD shareholder meeting (Glass Lewis &mdash; a proxy adviser to institutional investors &mdash; recommends FOR; WBD board also unanimously FOR)</li>
+    <li><strong style="color:var(--crimson-soft);">Q3 2026:</strong> Expected closing</li>
+  </ul>
+  <div class="slide-num">19 / 20</div>
+</section>
+
+<!-- SLIDE 20 — Closing questions -->
+<section class="slide title" data-n="20">
+  <div class="eyebrow">Closing questions</div>
+  <h1 style="max-width: 26ch; font-size: 3.4rem;">Many trade-offs, few easy answers</h1>
+  <ul style="margin-top: 1.8rem; font-size: 1.4rem; color: rgba(247,243,234,0.92); max-width: 58ch; line-height: 1.5; list-style: none; padding-left: 0;">
+    <li style="margin-bottom: 1rem; padding-left: 1.6rem; text-indent: -1.6rem;"><strong style="color: var(--crimson-soft); margin-right: 0.4rem;">1.</strong> How do you trade off <em>deal certainty</em> against a higher <em>headline price</em>?</li>
+    <li style="margin-bottom: 1rem; padding-left: 1.6rem; text-indent: -1.6rem;"><strong style="color: var(--crimson-soft); margin-right: 0.4rem;">2.</strong> How do you trade off <em>fiduciary duty to shareholders</em> against <em>broader stakeholder impact</em> &mdash; jobs, creators, audiences?</li>
+    <li style="margin-bottom: 1rem; padding-left: 1.6rem; text-indent: -1.6rem;"><strong style="color: var(--crimson-soft); margin-right: 0.4rem;">3.</strong> Who is the <em>real winner</em> &mdash; and who is the <em>real loser</em> &mdash; of the Battle for WBD?</li>
+  </ul>
+  <div class="slide-num">20 / 20</div>
+</section>
+
+<!-- SLIDE 21 — Thank you -->
+<section class="slide title" data-n="21">
+  <div class="eyebrow">Thank you</div>
+  <h1 style="max-width: 18ch; font-size: 3.8rem;">Thank you for joining in the Battle for Warner&nbsp;Bros. Discovery!</h1>
+  <p class="subtitle" style="margin-top: 2rem;">FNCE2510 &middot; Prof. Lu Liu</p>
+  <div class="slide-num">21 / 21</div>
+</section>
+
+</div>
+
+<div class="progress" id="progress"></div>
+<div class="nav-help">← → ARROWS · F FULLSCREEN · ESC · HOME/END</div>
+
+<script>
+(function () {
+  var slides = document.querySelectorAll('.slide');
+  var total = slides.length;
+  var current = 0;
+  var progress = document.getElementById('progress');
+
+  // Auto-populate slide numbers on every slide so they stay in sync if slides are added/removed.
+  function pad2(n) { return (n < 10 ? '0' : '') + n; }
+  slides.forEach(function (s, idx) {
+    var n = s.querySelector('.slide-num');
+    if (n) n.textContent = pad2(idx + 1) + ' / ' + total;
+  });
+
+  function show(i) {
+    if (i < 0) i = 0;
+    if (i >= total) i = total - 1;
+    slides[current].classList.remove('active');
+    slides[i].classList.add('active');
+    current = i;
+    progress.style.width = ((i + 1) / total * 100) + '%';
+    // Update URL hash (handy for jumping to a slide)
+    history.replaceState(null, '', '#' + (i + 1));
+  }
+
+  document.addEventListener('keydown', function (e) {
+    switch (e.key) {
+      case 'ArrowRight':
+      case 'ArrowDown':
+      case ' ':
+      case 'PageDown':
+        show(current + 1); e.preventDefault(); break;
+      case 'ArrowLeft':
+      case 'ArrowUp':
+      case 'PageUp':
+        show(current - 1); e.preventDefault(); break;
+      case 'Home':
+        show(0); e.preventDefault(); break;
+      case 'End':
+        show(total - 1); e.preventDefault(); break;
+      case 'f':
+      case 'F':
+        if (!document.fullscreenElement) document.documentElement.requestFullscreen();
+        else document.exitFullscreen();
+        break;
+    }
+  });
+
+  // Click forward, shift-click backward
+  document.addEventListener('click', function (e) {
+    // ignore clicks on interactive elements if ever added
+    if (e.target.closest('a,button,input,label')) return;
+    if (e.shiftKey) show(current - 1);
+    else show(current + 1);
+  });
+
+  // Deep link
+  var hashN = parseInt(location.hash.replace('#', ''), 10);
+  if (!isNaN(hashN) && hashN >= 1 && hashN <= total) {
+    show(hashN - 1);
+  } else {
+    progress.style.width = (1 / total * 100) + '%';
+  }
+})();
+</script>
+
+</body>
+</html>
