@@ -1,0 +1,6 @@
+.claude/
+*.docx
+*.xlsx
+*.pdf
+__pycache__/
+*.pyc
